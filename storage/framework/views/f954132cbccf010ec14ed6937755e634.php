@@ -1,5 +1,10 @@
 
-<?php $t = $slot['type']; ?>
+<?php $t = $slot['type']; $isBound = isset($bound[$slot['key']]) && ! str_contains($name, 'groups['); ?>
+<?php if($isBound): ?>
+<div class="mb-3"><label class="form-label small fw-semibold"><?php echo e($slot['label']); ?></label>
+    <div class="form-control bg-light small text-muted" style="min-height:38px"><?php echo e(\Illuminate\Support\Str::limit($bound[$slot['key']], 80)); ?></div>
+    <div class="form-text">Set in <a href="<?php echo e(route('admin.settings.index')); ?>">Website Settings</a> (applies to the whole site).</div></div>
+<?php else: ?>
 <?php if($t === 'hidden'): ?>
     <input type="hidden" name="<?php echo e($name); ?>" value="<?php echo e($value); ?>" data-attr="<?php echo e($slot['attr'] ?? ''); ?>">
 <?php else: ?>
@@ -32,5 +37,6 @@ if (isset($__messageOriginal)) { $message = $__messageOriginal; }
 endif;
 unset($__errorArgs, $__bag); ?>
 </div>
+<?php endif; ?>
 <?php endif; ?>
 <?php /**PATH /home/claude/gold/resources/views/admin/sections/_field.blade.php ENDPATH**/ ?>

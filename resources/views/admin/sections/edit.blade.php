@@ -25,7 +25,7 @@
         <div class="card-body"><div class="row">
         @foreach ($def['slots'] as $slot)
             <div class="{{ in_array($slot['type'], ['textarea']) ? 'col-12' : 'col-md-6' }}">
-                @include('admin.sections._field', ['slot' => $slot, 'name' => "slots[{$slot['key']}]", 'value' => old("slots.{$slot['key']}", $values['slots'][$slot['key']] ?? ''), 'fid' => 'f-' . $slot['key']])
+                @include('admin.sections._field', ['bound' => $bound, 'slot' => $slot, 'name' => "slots[{$slot['key']}]", 'value' => old("slots.{$slot['key']}", $values['slots'][$slot['key']] ?? ''), 'fid' => 'f-' . $slot['key']])
             </div>
         @endforeach
         </div></div></div>
@@ -52,7 +52,7 @@
                     <div class="p-3"><div class="row">
                     @foreach ($g['slots'] as $slot)
                         <div class="{{ $slot['type'] === 'hidden' ? '' : (in_array($slot['type'], ['textarea']) ? 'col-12' : 'col-md-6') }}">
-                            @include('admin.sections._field', ['slot' => $slot, 'name' => "groups[{$g['key']}][{$n}][{$slot['key']}]", 'value' => old("groups.{$g['key']}.{$n}.{$slot['key']}", $item[$slot['key']] ?? ''), 'fid' => "f-{$g['key']}-{$n}-{$slot['key']}"])
+                            @include('admin.sections._field', ['bound' => [], 'slot' => $slot, 'name' => "groups[{$g['key']}][{$n}][{$slot['key']}]", 'value' => old("groups.{$g['key']}.{$n}.{$slot['key']}", $item[$slot['key']] ?? ''), 'fid' => "f-{$g['key']}-{$n}-{$slot['key']}"])
                         </div>
                     @endforeach
                     </div></div>

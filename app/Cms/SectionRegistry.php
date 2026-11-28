@@ -59,6 +59,34 @@ class SectionRegistry
         ];
     }
 
+    /** slot key => setting key for slots controlled by Website Settings. */
+    public static function bindings(string $type): array
+    {
+        return config("cms.bindings.{$type}", []);
+    }
+
+    /** Values from Website Settings that override template slots (only non-empty settings). */
+    public static function boundValues(string $type): array
+    {
+        $out = [];
+        foreach (self::bindings($type) as $slot => $key) {
+            $v = \App\Models\Setting::get($key);
+            if ($v === null || $v === '') {
+                continue;
+            }
+            if (in_array($key, ['logo', 'logo_dark', 'footer_logo', 'favicon', 'default_image'], true)) {
+                $m = \App\Models\Media::find((int) $v);
+                if (! $m) {
+                    continue;
+                }
+                $v = $m->url;
+            }
+            $out[$slot] = $v;
+        }
+
+        return $out;
+    }
+
     /** Section types that may be added to a page (everything except global blocks). */
     public static function addable(): array
     {

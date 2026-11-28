@@ -18,6 +18,7 @@ class SectionRenderer
             return '';
         }
         $merged = SectionRegistry::merge($type, $content);
+        $merged['slots'] = array_replace($merged['slots'], SectionRegistry::boundValues($type));
 
         return view("sections.{$type}", ['s' => $merged['slots'], 'g' => $merged['groups']])->render();
     }

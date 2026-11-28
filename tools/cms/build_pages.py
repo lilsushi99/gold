@@ -81,8 +81,7 @@ def build_home():
             html = src[src.index(a) + len(a):src.index(b)]
         write_section(stype, label, 'home', html)
         secs.append((stype, label))
-    pages['home'] = {'title': 'Home', 'slug': 'home', 'template': 'default', 'is_home': True, 'is_system': True, 'sections': secs,
-                     'seo_title': 'Orisa - Creative Agency', 'meta_description': ''}
+    pages['home'] = {'title': 'Home', 'slug': 'home', 'template': 'default', 'is_home': True, 'is_system': True, 'sections': secs}
     return pages
 
 

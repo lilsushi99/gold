@@ -1,5 +1,10 @@
 {{-- Renders one editable field. Vars: $slot (definition), $name (input name), $value, $fid (unique id) --}}
-@php $t = $slot['type']; @endphp
+@php $t = $slot['type']; $isBound = isset($bound[$slot['key']]) && ! str_contains($name, 'groups['); @endphp
+@if ($isBound)
+<div class="mb-3"><label class="form-label small fw-semibold">{{ $slot['label'] }}</label>
+    <div class="form-control bg-light small text-muted" style="min-height:38px">{{ \Illuminate\Support\Str::limit($bound[$slot['key']], 80) }}</div>
+    <div class="form-text">Set in <a href="{{ route('admin.settings.index') }}">Website Settings</a> (applies to the whole site).</div></div>
+@else
 @if ($t === 'hidden')
     <input type="hidden" name="{{ $name }}" value="{{ $value }}" data-attr="{{ $slot['attr'] ?? '' }}">
 @else
@@ -25,4 +30,5 @@
     @endif
     @error(Str::of($name)->replace(['[', ']'], ['.', ''])->toString())<div class="text-danger small mt-1">{{ $message }}</div>@enderror
 </div>
+@endif
 @endif

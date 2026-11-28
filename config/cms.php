@@ -19,4 +19,15 @@ return [
             'mp4' => ['video/mp4'], 'webm' => ['video/webm'],
         ],
     ],
+
+    /*
+     * Template slots controlled by Website Settings (setting value wins when it is not empty).
+     * section type => [slot key => setting key]. Media settings hold a media id and are converted to a URL.
+     */
+    'bindings' => [
+        'global_header' => ['s2' => 'logo', 's3' => 'site_name', 's4' => 'site_name'],
+        'global_footer' => ['s1' => 'footer_logo', 's2' => 'site_name', 's7' => 'contact_phone', 's8' => 'contact_email', 's12' => 'footer_copyright'],
+        'global_offcanvas' => ['s2' => 'logo', 's3' => 'site_name', 's4' => 'site_name', 's6' => 'site_description',
+            's12' => 'logo', 's13' => 'site_name', 's14' => 'site_name'],
+    ],
 ];

@@ -24,7 +24,7 @@
         <div class="card-body"><div class="row">
         <?php $__currentLoopData = $def['slots']; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $slot): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
             <div class="<?php echo e(in_array($slot['type'], ['textarea']) ? 'col-12' : 'col-md-6'); ?>">
-                <?php echo $__env->make('admin.sections._field', ['slot' => $slot, 'name' => "slots[{$slot['key']}]", 'value' => old("slots.{$slot['key']}", $values['slots'][$slot['key']] ?? ''), 'fid' => 'f-' . $slot['key']], array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?>
+                <?php echo $__env->make('admin.sections._field', ['bound' => $bound, 'slot' => $slot, 'name' => "slots[{$slot['key']}]", 'value' => old("slots.{$slot['key']}", $values['slots'][$slot['key']] ?? ''), 'fid' => 'f-' . $slot['key']], array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?>
             </div>
         <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?>
         </div></div></div>
@@ -51,7 +51,7 @@
                     <div class="p-3"><div class="row">
                     <?php $__currentLoopData = $g['slots']; $__env->addLoop($__currentLoopData); foreach($__currentLoopData as $slot): $__env->incrementLoopIndices(); $loop = $__env->getLastLoop(); ?>
                         <div class="<?php echo e($slot['type'] === 'hidden' ? '' : (in_array($slot['type'], ['textarea']) ? 'col-12' : 'col-md-6')); ?>">
-                            <?php echo $__env->make('admin.sections._field', ['slot' => $slot, 'name' => "groups[{$g['key']}][{$n}][{$slot['key']}]", 'value' => old("groups.{$g['key']}.{$n}.{$slot['key']}", $item[$slot['key']] ?? ''), 'fid' => "f-{$g['key']}-{$n}-{$slot['key']}"], array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?>
+                            <?php echo $__env->make('admin.sections._field', ['bound' => [], 'slot' => $slot, 'name' => "groups[{$g['key']}][{$n}][{$slot['key']}]", 'value' => old("groups.{$g['key']}.{$n}.{$slot['key']}", $item[$slot['key']] ?? ''), 'fid' => "f-{$g['key']}-{$n}-{$slot['key']}"], array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?>
                         </div>
                     <?php endforeach; $__env->popLoop(); $loop = $__env->getLastLoop(); ?>
                     </div></div>

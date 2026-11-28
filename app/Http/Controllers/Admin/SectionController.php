@@ -51,6 +51,7 @@ class SectionController extends Controller
 
         return view('admin.sections.edit', [
             'page' => $page, 'section' => $section, 'def' => $def, 'values' => $merged, 'uid' => $uid,
+            'bound' => SectionRegistry::boundValues($section['type']),
             'pagePaths' => Page::where('slug', '!=', '_global')->orderBy('title')->get(['title', 'slug', 'is_home']),
             'breadcrumbs' => ['Website Pages' => route('admin.pages.index'), $page->title => route('admin.pages.edit', $page), $section['label'] ?: $def['label'] => null],
         ]);

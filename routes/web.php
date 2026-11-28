@@ -4,7 +4,11 @@ use App\Http\Controllers\Admin\Auth\LoginController;
 use App\Http\Controllers\Admin\Auth\PasswordController;
 use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\MediaController;
+use App\Http\Controllers\Admin\MenuController;
 use App\Http\Controllers\Admin\PageController as AdminPageController;
+use App\Http\Controllers\Admin\RoleController;
+use App\Http\Controllers\Admin\SettingController;
+use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\Admin\SectionController;
 use App\Http\Controllers\PageController;
 use Illuminate\Support\Facades\Route;
@@ -55,6 +59,42 @@ Route::prefix('admin')->name('admin.')->group(function () {
             Route::post('pages/{page}/sections/{uid}/move', [SectionController::class, 'move'])->name('sections.move');
             Route::post('pages/{page}/sections/{uid}/duplicate', [SectionController::class, 'duplicate'])->name('sections.duplicate');
             Route::delete('pages/{page}/sections/{uid}', [SectionController::class, 'destroy'])->name('sections.destroy');
+        });
+
+        // Website settings
+        Route::middleware('permission:settings.manage')->group(function () {
+            Route::get('settings', [SettingController::class, 'index'])->name('settings.index');
+            Route::put('settings/{group}', [SettingController::class, 'update'])->name('settings.update');
+        });
+
+        // Users and roles
+        Route::middleware('permission:users.manage')->group(function () {
+            Route::get('users', [UserController::class, 'index'])->name('users.index');
+            Route::get('users/create', [UserController::class, 'create'])->name('users.create');
+            Route::post('users', [UserController::class, 'store'])->name('users.store');
+            Route::get('users/{user}/edit', [UserController::class, 'edit'])->name('users.edit');
+            Route::put('users/{user}', [UserController::class, 'update'])->name('users.update');
+            Route::delete('users/{user}', [UserController::class, 'destroy'])->name('users.destroy');
+        });
+
+        Route::middleware(['permission:users.manage', 'super'])->group(function () {
+            Route::get('roles', [RoleController::class, 'index'])->name('roles.index');
+            Route::get('roles/create', [RoleController::class, 'create'])->name('roles.create');
+            Route::post('roles', [RoleController::class, 'store'])->name('roles.store');
+            Route::get('roles/{role}/edit', [RoleController::class, 'edit'])->name('roles.edit');
+            Route::put('roles/{role}', [RoleController::class, 'update'])->name('roles.update');
+            Route::delete('roles/{role}', [RoleController::class, 'destroy'])->name('roles.destroy');
+        });
+
+        // Navigation menus
+        Route::middleware('permission:menus.manage')->prefix('menus')->name('menus.')->group(function () {
+            Route::get('/', [MenuController::class, 'index'])->name('index');
+            Route::get('{menu}', [MenuController::class, 'show'])->name('show');
+            Route::post('{menu}/items', [MenuController::class, 'store'])->name('items.store');
+            Route::put('{menu}/items/{item}', [MenuController::class, 'update'])->name('items.update');
+            Route::post('{menu}/items/{item}/move', [MenuController::class, 'move'])->name('items.move');
+            Route::post('{menu}/items/{item}/toggle', [MenuController::class, 'toggle'])->name('items.toggle');
+            Route::delete('{menu}/items/{item}', [MenuController::class, 'destroy'])->name('items.destroy');
         });
 
         // Media library (the picker feed is available to anyone who edits content)
