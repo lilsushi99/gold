@@ -19,9 +19,9 @@ class Html
             return '';
         }
         if (! preg_match('/<\s*(p|ul|ol|h[2-4]|blockquote|figure|div)\b/i', $html)) {
+            // Plain-ish text: blank lines become paragraphs, single newlines become <br>; inline tags are kept (then sanitised below).
             $paras = preg_split('/\n{2,}/', str_replace("\r\n", "\n", $html));
-            $html = implode('', array_map(fn ($p) => '<p>' . nl2br(e(trim($p)), false) . '</p>', array_filter($paras, fn ($p) => trim($p) !== '')));
-            return $html;
+            $html = implode('', array_map(fn ($p) => '<p>' . nl2br(trim($p), false) . '</p>', array_filter($paras, fn ($p) => trim($p) !== '')));
         }
         $prev = libxml_use_internal_errors(true);
         $doc = new DOMDocument();

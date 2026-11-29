@@ -8,7 +8,7 @@
             ['Blog / News', 'admin.posts.index', 'posts.manage', 'M4 5h16M4 10h16M4 15h10'],
             ['Media Library', 'admin.media.index', 'media.manage', 'M3 5h18v14H3zM3 15l5-5 4 4 3-3 6 6'],
             ['Navigation', 'admin.menus.index', 'menus.manage', 'M4 6h16M4 12h16M4 18h16'],
-            ['Content Modules', 'admin.modules.index', 'content.manage', 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'],
+            ['Portfolio', 'admin.projects.index', 'content.manage', 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z'],
             ['Enquiries', 'admin.submissions.index', 'submissions.manage', 'M3 6h18v12H3zM3 7l9 6 9-6'],
         ],
         'SEO' => [

@@ -6,6 +6,7 @@ use App\Http\Controllers\Admin\DashboardController;
 use App\Http\Controllers\Admin\MediaController;
 use App\Http\Controllers\Admin\MenuController;
 use App\Http\Controllers\Admin\PageController as AdminPageController;
+use App\Http\Controllers\Admin\ProjectController as AdminProjectController;
 use App\Http\Controllers\Admin\RoleController;
 use App\Http\Controllers\Admin\SettingController;
 use App\Http\Controllers\Admin\UserController;
@@ -60,6 +61,16 @@ Route::prefix('admin')->name('admin.')->group(function () {
             Route::post('pages/{page}/sections/{uid}/move', [SectionController::class, 'move'])->name('sections.move');
             Route::post('pages/{page}/sections/{uid}/duplicate', [SectionController::class, 'duplicate'])->name('sections.duplicate');
             Route::delete('pages/{page}/sections/{uid}', [SectionController::class, 'destroy'])->name('sections.destroy');
+        });
+
+        // Portfolio
+        Route::middleware('permission:content.manage')->group(function () {
+            Route::get('projects', [AdminProjectController::class, 'index'])->name('projects.index');
+            Route::get('projects/create', [AdminProjectController::class, 'create'])->name('projects.create');
+            Route::post('projects', [AdminProjectController::class, 'store'])->name('projects.store');
+            Route::get('projects/{project}/edit', [AdminProjectController::class, 'edit'])->name('projects.edit');
+            Route::put('projects/{project}', [AdminProjectController::class, 'update'])->name('projects.update');
+            Route::delete('projects/{project}', [AdminProjectController::class, 'destroy'])->name('projects.destroy');
         });
 
         // Website settings

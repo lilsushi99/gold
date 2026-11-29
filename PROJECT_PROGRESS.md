@@ -40,20 +40,23 @@ Seeder reads `ADMIN_EMAIL` / `ADMIN_PASSWORD` from `.env`; the SQL export contai
         `tests/manual/public_site.py` 16/16 (assets load, DB edit visible, hidden section, draft/scheduled 404, preview, redirects); `auth_flow.py` 16/16.
       * Assets: `tools/sync_assets.py <pages...>` copies css/js/fonts fully + only images used by the listed pages into `public/assets` (19 MB for the homepage).
 
+- [x] Admin (all tested, see tests/manual/*.py): media library (27 checks), pages + sections + draft/preview/publish + revisions (41), navigation manager (16),
+      users & roles with last-super-admin/escalation guards (36, shared script with settings), website settings bound to header/footer/side-panel slots (see config/cms.php `bindings`),
+      portfolio manager with SEO panel (31). Login/auth 16, public site 16, homepage parity 100% (1419/1419 elements).
+- [x] Portfolio: layout **portfolio-1** (filterable grid) + **portfolio-details-1**. `projects` table (client, category, completed_on, role, duration, tags, intro, content, quote, cover, gallery, project_url, status, position, SEO via seo_metadata).
+      Grid + filter buttons are `<x-cms-portfolio-grid/>` / `<x-cms-portfolio-filters/>` components (original markup, DB data). Demo projects are imported by ContentSeeder as records (template images registered as Media with path `assets/...`, never deleted from disk).
+- Draft/publish: editors change only `pages.draft` (JSON); `PageDraft::publish()` updates live rows in place (stable section ids `s<id>`), keeps 25 revisions; admin preview (`?preview=1`) renders the draft; visitors keep seeing live content.
+
+## Known gaps / honest notes
+- **Inner pages use a different header variant than the homepage** (original portfolio-1 header: `menu-light style-1`, `favicon.svg`, no `changeless`). Currently every page shows the homepage header. Fix when converting inner pages: add a second global header block (`global_header_inner`) chosen per page template.
+- `/portfolio` list parity vs original `portfolio-1.html` was only checked for the header (differs as above); body/grid parity still to be measured with `tests/manual/parity.py` after the header fix.
+- Real-browser visual testing (desktop/tablet/mobile) has NOT been done (no browser in the sandbox). Must be done by a human or on a machine with a browser before launch.
+- Rich text editing is a plain textarea (blank line = paragraph, basic HTML allowed and sanitised by `App\Support\Html`). A WYSIWYG editor can be vendored later.
+- Footer/social/offcanvas link lists remain plain editable groups (not bound to settings).
+
 ## NOT done yet (do not assume any of this exists)
-- Other public pages are NOT converted yet (about, services, portfolio list + details, blog list + details, team, pricing, faqs, contact, 404). Links to them in
-  the homepage/footers currently 404 (hrefs were mapped to clean URLs in `URL_MAP` of build_pages.py: /about, /services, /portfolio, /blog, /contact ...).
-  Next: add them to `build_pages.py` (choose ONE variant each; portfolio layout still to choose), run `tools/sync_assets.py index.html about-1.html ...`, rebuild, reseed.
-- Header/footer link lists and social icons are plain slots/groups, not yet bound to menus/settings (footer menus, contact email/phone, social URLs -> `settings`). Primary menu = only "Home".
-- No admin UI yet for pages/sections (slot editor, group add/remove/reorder, hide/reorder sections, add section types to a page, duplicate, revisions UI), media library, menus,
-  posts/categories/tags, services/projects/team/testimonials/faqs/pricing modules, enquiries + working forms (all template forms are still `action="#"`), settings, users/roles,
-  activity-log viewer. Sidebar links stay hidden until their routes exist.
-- Portfolio/blog/team detail pages need DB models-driven rendering (tables exist: projects, posts, team_members).
-- SEO admin: previews, sitemap.xml, robots.txt endpoint + editor, redirects middleware, `.html` legacy URL 301s, structured data (Organisation/Breadcrumb/Article), noindex handling in sitemap.
-- Group "duplicate item" must suffix hidden id-like values (id/aria-controls/data-bs-target/for) to keep accordions working (design: append same suffix to every hidden slot value with attr in that list).
-- Image upload/resize/WebP, SVG sanitising, file validation; Backup/DB tools page.
-- Tests: only manual HTTP scripts in `tests/manual/`; phpunit not installed in sandbox vendor.
-- Docs: CPANEL_DEPLOYMENT.md, DATABASE_GUIDE.md, ADMIN_GUIDE.md still to write.
+- Blog (posts/categories/tags admin + public list/detail), remaining public pages (about, services, team, pricing, faqs, contact, 404), SEO manager (global SEO screens, sitemap.xml, robots.txt editor, redirects + legacy .html 301s, structured data),
+  contact forms + enquiries admin, activity log viewer, backup/DB page, services/team/testimonials/faq/pricing modules, docs (CPANEL_DEPLOYMENT.md, DATABASE_GUIDE.md, ADMIN_GUIDE.md), phpunit tests.
 
 ## Decisions (from client)
 One homepage = light `index.html` + a real dark/light switch (inspect dark twins first: keep structural differences as components);
@@ -61,8 +64,7 @@ one representative layout per inner page type; portfolio = one chosen layout, da
 admin must manage all meaningful content of every selected page; admins can create new pages from reusable layouts/section components.
 
 ## Exact next task
-1. Phase 3/5 (admin for what already exists): `Admin\PageController` (list/create/duplicate/delete/publish/schedule/preview, slug, template),
-   `Admin\SectionController` + slot editor view generated from `SectionRegistry::find($type)` (text/textarea/url/image(media picker)/alt inputs, hidden slots not shown,
-   groups with add/duplicate/remove/reorder), section hide/show + reorder + add-from-registry, revisions snapshot on save (`page_revisions`), activity log entries, `permission:` middleware.
-2. Admin: media library (needed by the image slot picker), global settings (bind footer/offcanvas contact+social slots), menus editor.
-3. Then convert remaining pages (see NOT done yet), SEO admin + sitemap/robots/redirects, forms, modules, docs, final testing + SQL regeneration (`tools/export-sql.sh`).
+1. Fix inner-page header variant (see gaps), measure `/portfolio` body parity vs `portfolio-1.html`.
+2. Blog: models exist (posts, categories, tags). Admin CRUD (reuse `admin/partials/seo-fields` + `SeoForm`, `Html::clean`), public list from `archive-1.html` + detail from `blog-details.html` (same technique as portfolio: components for the loop, Blade detail template).
+3. Convert about / services / team / pricing / faqs / contact / 404 via `tools/cms/build_pages.py` (slot sections), run `tools/sync_assets.py` with the new pages, reseed, parity-test each.
+4. SEO manager + sitemap/robots/redirects, forms + enquiries, activity log viewer, docs, regenerate SQL (`tools/export-sql.sh`), final regression.
