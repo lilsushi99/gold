@@ -29,10 +29,16 @@ return new class extends Migration
             $t->string('slug')->unique();
             $t->string('client')->nullable();
             $t->string('category', 120)->nullable()->index();
-            $t->string('year', 4)->nullable();
+            $t->date('completed_on')->nullable();
             $t->string('role')->nullable();
-            $t->text('summary')->nullable();
-            $t->longText('content')->nullable();
+            $t->string('duration', 60)->nullable();
+            $t->string('summary')->nullable();          // short one-line description (card subtitle)
+            $t->text('intro')->nullable();              // introduction paragraph on the project page
+            $t->longText('content')->nullable();        // case study body (sanitised HTML)
+            $t->json('tags')->nullable();               // small chips shown on the card
+            $t->text('quote')->nullable();
+            $t->string('quote_author')->nullable();
+            $t->string('quote_role')->nullable();
             $t->foreignId('cover_media_id')->nullable()->constrained('media')->nullOnDelete();
             $t->json('gallery')->nullable();            // array of media ids
             $t->string('project_url', 500)->nullable();

@@ -1,0 +1,149 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "FAQ",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "FAQ",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "Frequently",
+   "hint": "div.col-lg-4 > h3.section-title"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Heading",
+   "default": "Asked Questions",
+   "hint": "div.col-lg-4 > h3.section-title"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Heading",
+   "default": "Your questions about our process, services,",
+   "hint": "div.col-lg-4 > h4.h6"
+  },
+  {
+   "key": "s6",
+   "type": "text",
+   "label": "Heading",
+   "default": "and workflow—answered.",
+   "hint": "div.col-lg-4 > h4.h6"
+  },
+  {
+   "key": "s7",
+   "type": "text",
+   "label": "Text",
+   "default": "1",
+   "hint": "div.box-number > span.at-faq-number"
+  },
+  {
+   "key": "s8",
+   "type": "text",
+   "label": "Button text",
+   "default": "How does your design process work?",
+   "hint": "div.at-faq-header > button.at-faq-button"
+  },
+  {
+   "key": "s9",
+   "type": "textarea",
+   "label": "Paragraph",
+   "default": "Our process includes discovery, strategy, design, feedback, and delivery — ensuring clarity, collaboration, and results at every stage.",
+   "hint": "div.at-faq-body > p"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (div.at-faq-item)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "2",
+     "hint": "div.box-number > span.at-faq-number"
+    },
+    {
+     "key": "t2",
+     "type": "hidden",
+     "label": "Hidden attribute: data-bs-target",
+     "default": "#collapseTwo",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "data-bs-target"
+    },
+    {
+     "key": "t3",
+     "type": "hidden",
+     "label": "Hidden attribute: aria-controls",
+     "default": "collapseTwo",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "aria-controls"
+    },
+    {
+     "key": "t4",
+     "type": "text",
+     "label": "Button text",
+     "default": "How long does a typical project take?",
+     "hint": "div.at-faq-header > button.at-faq-button"
+    },
+    {
+     "key": "t5",
+     "type": "hidden",
+     "label": "Hidden attribute: id",
+     "default": "collapseTwo",
+     "hint": "div.accordion > div.at-faq-item > div",
+     "attr": "id"
+    },
+    {
+     "key": "t6",
+     "type": "textarea",
+     "label": "Paragraph",
+     "default": "Timelines vary by scope, but most projects take between 2–6 weeks — with clear milestones to keep everything on track.",
+     "hint": "div.at-faq-body > p"
+    }
+   ],
+   "items": [
+    {
+     "t1": "2",
+     "t2": "#collapseTwo",
+     "t3": "collapseTwo",
+     "t4": "How long does a typical project take?",
+     "t5": "collapseTwo",
+     "t6": "Timelines vary by scope, but most projects take between 2–6 weeks — with clear milestones to keep everything on track."
+    },
+    {
+     "t1": "3",
+     "t2": "#collapseThree",
+     "t3": "collapseThree",
+     "t4": "Do you work with startups or only established brands?",
+     "t5": "collapseThree",
+     "t6": "We work with both startups and established brands — tailoring our approach to fit each stage of growth."
+    },
+    {
+     "t1": "4",
+     "t2": "#collapseFour",
+     "t3": "collapseFour",
+     "t4": "Can you handle custom or complex requests?",
+     "t5": "collapseFour",
+     "t6": "Yes — we specialize in custom and complex projects, creating flexible solutions to meet unique needs."
+    }
+   ]
+  }
+ ],
+ "type": "portfolio_cta",
+ "label": "Call-to-action",
+ "category": "portfolio"
+}

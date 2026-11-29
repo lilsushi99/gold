@@ -83,5 +83,21 @@
     "Latest posts"
    ]
   ]
+ },
+ "portfolio": {
+  "title": "Portfolio",
+  "slug": "portfolio",
+  "template": "default",
+  "is_system": true,
+  "sections": [
+   [
+    "portfolio_main",
+    "Portfolio heading, filters and project grid"
+   ],
+   [
+    "portfolio_cta",
+    "Call-to-action"
+   ]
+  ]
  }
 }

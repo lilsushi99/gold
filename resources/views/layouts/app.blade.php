@@ -20,14 +20,14 @@
     <link rel="stylesheet" href="{{ asset('assets/css/vendors/spacing.css') }}">
     <!-- Main CSS -->
     <link rel="stylesheet" href="{{ asset('assets/css/main.css') }}">
-    <style>[data-bs-theme=dark] main.bg-neutral-0{background-color:transparent!important}</style>
+    <style>[data-bs-theme=dark] main.bg-neutral-0,[data-bs-theme=dark] main.bg-neutral-50{background-color:transparent!important}</style>
     @include('partials.analytics-head')
 </head>
 
 <body class="at-magic-cursor">
     @include('partials.analytics-body')
     @if ($preview)
-        <div style="position:fixed;z-index:99999;left:0;right:0;top:0;background:#c8f169;color:#1d2410;text-align:center;font:600 13px/28px system-ui">PREVIEW - this page is not public ({{ $page->status }})</div>
+        <div style="position:fixed;z-index:99999;left:0;right:0;top:0;background:#c8f169;color:#1d2410;text-align:center;font:600 13px/28px system-ui">PREVIEW - this page is not public ({{ $previewLabel ?? $page?->status }})</div>
     @endif
     {!! $globals['global_search'] ?? '' !!}
     {!! $globals['global_header'] ?? '' !!}
@@ -40,7 +40,7 @@
     <!-- End magic cursor -->
     <div id="smooth-wrapper">
         <div id="smooth-content">
-            <main class="bg-neutral-0">
+            <main class="{{ $mainClass ?? 'bg-neutral-0' }}">
                 {!! $body !!}
             </main>
             {!! $globals['global_footer'] ?? '' !!}

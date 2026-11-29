@@ -5,7 +5,9 @@ namespace Database\Seeders;
 use App\Cms\SectionRegistry;
 use App\Models\Menu;
 use App\Models\MenuItem;
+use App\Models\Media;
 use App\Models\Page;
+use App\Models\Project;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 
@@ -42,11 +44,37 @@ class ContentSeeder extends Seeder
                 }
             }
 
+            $this->projects();
+
             $menu = Menu::firstOrCreate(['location' => 'primary'], ['name' => 'Primary navigation']);
             if ($menu->items()->count() === 0) {
                 $home = Page::where('is_home', true)->first();
                 MenuItem::create(['menu_id' => $menu->id, 'label' => 'Home', 'type' => 'page', 'page_id' => $home?->id, 'position' => 0]);
             }
         });
+    }
+
+    /** Imports the demo projects as real records (template images are registered in the Media Library). */
+    private function projects(): void
+    {
+        $file = database_path('content/projects.json');
+        if (! file_exists($file) || Project::exists()) {
+            return;
+        }
+        $media = function (string $path, string $alt) {
+            return Media::firstOrCreate(['path' => $path], [
+                'disk' => 'public', 'filename' => basename($path), 'original_name' => basename($path), 'mime_type' => 'image/webp', 'extension' => 'webp',
+                'kind' => 'image', 'size' => 0, 'alt_text' => $alt, 'title' => $alt,
+            ]);
+        };
+        foreach (json_decode(file_get_contents($file), true) as $i => $p) {
+            $cover = $media($p['image'], $p['title']);
+            Project::create([
+                'title' => $p['title'], 'slug' => $p['slug'], 'client' => $p['client'], 'category' => $p['category'], 'completed_on' => $p['completed_on'],
+                'role' => $p['role'], 'duration' => $p['duration'], 'summary' => $p['summary'], 'intro' => $p['intro'], 'content' => $p['content'], 'tags' => $p['tags'],
+                'quote' => $p['quote'], 'quote_author' => $p['quote_author'], 'quote_role' => $p['quote_role'], 'cover_media_id' => $cover->id,
+                'gallery' => collect($p['gallery'])->map(fn ($g) => $media($g, $p['title'])->id)->all(), 'position' => $i, 'is_featured' => $p['is_featured'], 'status' => 'published',
+            ]);
+        }
     }
 }

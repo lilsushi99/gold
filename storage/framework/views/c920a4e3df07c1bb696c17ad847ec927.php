@@ -20,14 +20,14 @@
     <link rel="stylesheet" href="<?php echo e(asset('assets/css/vendors/spacing.css')); ?>">
     <!-- Main CSS -->
     <link rel="stylesheet" href="<?php echo e(asset('assets/css/main.css')); ?>">
-    <style>[data-bs-theme=dark] main.bg-neutral-0{background-color:transparent!important}</style>
+    <style>[data-bs-theme=dark] main.bg-neutral-0,[data-bs-theme=dark] main.bg-neutral-50{background-color:transparent!important}</style>
     <?php echo $__env->make('partials.analytics-head', array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?>
 </head>
 
 <body class="at-magic-cursor">
     <?php echo $__env->make('partials.analytics-body', array_diff_key(get_defined_vars(), ['__data' => 1, '__path' => 1]))->render(); ?>
     <?php if($preview): ?>
-        <div style="position:fixed;z-index:99999;left:0;right:0;top:0;background:#c8f169;color:#1d2410;text-align:center;font:600 13px/28px system-ui">PREVIEW - this page is not public (<?php echo e($page->status); ?>)</div>
+        <div style="position:fixed;z-index:99999;left:0;right:0;top:0;background:#c8f169;color:#1d2410;text-align:center;font:600 13px/28px system-ui">PREVIEW - this page is not public (<?php echo e($previewLabel ?? $page?->status); ?>)</div>
     <?php endif; ?>
     <?php echo $globals['global_search'] ?? ''; ?>
 
@@ -43,7 +43,7 @@
     <!-- End magic cursor -->
     <div id="smooth-wrapper">
         <div id="smooth-content">
-            <main class="bg-neutral-0">
+            <main class="<?php echo e($mainClass ?? 'bg-neutral-0'); ?>">
                 <?php echo $body; ?>
 
             </main>

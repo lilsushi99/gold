@@ -117,14 +117,18 @@ class MediaService
         $old = $media->only(['disk', 'path']);
         $media->update($new->only(['disk', 'path', 'filename', 'mime_type', 'extension', 'kind', 'size', 'width', 'height']) + ['original_name' => $new->original_name]);
         $new->delete();                                   // metadata row only; the file now belongs to $media
-        Storage::disk($old['disk'])->delete($old['path']);
+        if (! str_starts_with($old['path'], 'assets/')) {
+            Storage::disk($old['disk'])->delete($old['path']);
+        }
 
         return $media->refresh();
     }
 
     public function delete(Media $media): void
     {
-        Storage::disk($media->disk)->delete($media->path);
+        if (! str_starts_with($media->path, 'assets/')) {      // never delete the template's own files
+            Storage::disk($media->disk)->delete($media->path);
+        }
         $media->delete();
     }
 }

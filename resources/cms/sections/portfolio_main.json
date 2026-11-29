@@ -1,0 +1,79 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Heading",
+   "default": "Highlighted Projects",
+   "hint": "div.col-xxl-8 > h1.fz-ds-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "A thoughtful selection of work shaped by simplicity and meaningful outcomes.",
+   "hint": "div.col-xxl-3 > p.fz-font-lg"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "Portfolio projects",
+   "hint": "div.container > h2.position-absolute"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Text",
+   "default": "LOAD MORE PROJECTS",
+   "hint": "span > span.text-1"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Text",
+   "default": "LOAD MORE PROJECTS",
+   "hint": "span > span.text-2"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (option)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "hidden",
+     "label": "Hidden attribute: value",
+     "default": "1",
+     "hint": "div.d-flex > select.at-select > option",
+     "attr": "value"
+    },
+    {
+     "key": "t2",
+     "type": "text",
+     "label": "Text",
+     "default": "Latest",
+     "hint": "select.at-select > option"
+    }
+   ],
+   "items": [
+    {
+     "t1": "1",
+     "t2": "Latest"
+    },
+    {
+     "t1": "2",
+     "t2": "Oldest"
+    },
+    {
+     "t1": "3",
+     "t2": "Most Popular"
+    }
+   ]
+  }
+ ],
+ "type": "portfolio_main",
+ "label": "Portfolio heading, filters and project grid",
+ "category": "portfolio"
+}

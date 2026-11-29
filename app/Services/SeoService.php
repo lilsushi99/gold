@@ -9,6 +9,23 @@ use App\Models\Setting;
 /** Builds the <head> SEO data for a page: page-specific values, falling back to global defaults. */
 class SeoService
 {
+    public static function forProject(\App\Models\Project $project): array
+    {
+        $fake = new Page(['title' => $project->title, 'slug' => 'portfolio/' . $project->slug, 'is_home' => false]);
+        $fake->setRelation('seo', $project->seo);
+        $d = self::forPage($fake);
+        if (! $project->seo?->description) {
+            $d['description'] = \Illuminate\Support\Str::limit(strip_tags((string) ($project->summary ?: $project->intro)), 160) ?: $d['description'];
+            $d['og']['description'] = $project->seo?->og_description ?: $d['description'];
+            $d['twitter']['description'] = $project->seo?->twitter_description ?: $d['og']['description'];
+        }
+        if (! $project->seo?->og_image_id && $project->cover) {
+            $d['og']['image'] = $d['twitter']['image'] = url($project->cover->url);
+        }
+
+        return $d;
+    }
+
     public static function forPage(Page $page): array
     {
         $seo = $page->seo;
