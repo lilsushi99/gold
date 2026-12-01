@@ -1,0 +1,201 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "Insights & Inspiration",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "Insights & Inspiration",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "Explore our Latest journal",
+   "hint": "div.col-xxl-6 > h3.reveal-text"
+  },
+  {
+   "key": "s4",
+   "type": "url",
+   "label": "Link URL",
+   "default": "#",
+   "hint": "div.row > div.col-xxl-6 > a"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Text",
+   "default": "ALL ARTICLES",
+   "hint": "span > span.text-1"
+  },
+  {
+   "key": "s6",
+   "type": "text",
+   "label": "Text",
+   "default": "ALL ARTICLES",
+   "hint": "span > span.text-2"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (div.item)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "Optimize",
+     "hint": "div.blog-card-2__left > span.blog-card-2__category"
+    },
+    {
+     "key": "t2",
+     "type": "url",
+     "label": "Link URL",
+     "default": "/blog/details",
+     "hint": "div.blog-card-2__left > h4.h6 > a"
+    },
+    {
+     "key": "t3",
+     "type": "text",
+     "label": "Link text",
+     "default": "Designing Digital Experiences That Connect Brands and People",
+     "hint": "h4.h6 > a.blog-card-2__title-link"
+    },
+    {
+     "key": "t4",
+     "type": "text",
+     "label": "Text",
+     "default": "By",
+     "hint": "p.blog-card-2__meta > span.blog-card-2__meta-text"
+    },
+    {
+     "key": "t5",
+     "type": "url",
+     "label": "Link URL",
+     "default": "/team/details",
+     "hint": "div.blog-card-2__left > p.blog-card-2__meta > a"
+    },
+    {
+     "key": "t6",
+     "type": "text",
+     "label": "Link text",
+     "default": "Daniel",
+     "hint": "p.blog-card-2__meta > a.blog-card-2__author"
+    },
+    {
+     "key": "t7",
+     "type": "text",
+     "label": "Text",
+     "default": "– July 8, 2026",
+     "hint": "p.blog-card-2__meta > span.blog-card-2__meta-text"
+    },
+    {
+     "key": "t8",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "article.blog-card-2 > div.blog-card-2__thumb > a"
+    },
+    {
+     "key": "t9",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/pages/img-71.webp",
+     "hint": "div.blog-card-2__thumb > a.blog-card-2__img-link > img"
+    },
+    {
+     "key": "t10",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.blog-card-2__thumb > a.blog-card-2__img-link > img"
+    }
+   ],
+   "items": [
+    {
+     "t1": "Optimize",
+     "t2": "/blog/details",
+     "t3": "Designing Digital Experiences That Connect Brands and People",
+     "t4": "By",
+     "t5": "/team/details",
+     "t6": "Daniel",
+     "t7": "– July 8, 2026",
+     "t8": "#",
+     "t9": "assets/imgs/pages/img-71.webp",
+     "t10": "orisa"
+    },
+    {
+     "t1": "Trending",
+     "t2": "/blog/details",
+     "t3": "From Concept to Launch: Building Products That Truly Matter",
+     "t4": "By",
+     "t5": "/team/details",
+     "t6": "Olivia",
+     "t7": "– July 3, 2026",
+     "t8": "#",
+     "t9": "assets/imgs/pages/img-72.webp",
+     "t10": "orisa"
+    },
+    {
+     "t1": "marketing",
+     "t2": "/blog/details",
+     "t3": "Why Strong Visual Identity Is the Foundation of Modern Brands",
+     "t4": "By",
+     "t5": "/team/details",
+     "t6": "Lucas",
+     "t7": "– July 17, 2026",
+     "t8": "#",
+     "t9": "assets/imgs/pages/img-73.webp",
+     "t10": "orisa"
+    },
+    {
+     "t1": "Optimize",
+     "t2": "/blog/details",
+     "t3": "Designing Digital Experiences That Connect Brands and People",
+     "t4": "By",
+     "t5": "/team/details",
+     "t6": "Olivia",
+     "t7": "– July 28, 2026",
+     "t8": "#",
+     "t9": "assets/imgs/pages/img-51.webp",
+     "t10": "orisa"
+    },
+    {
+     "t1": "Trending",
+     "t2": "/blog/details",
+     "t3": "From Concept to Launch: Building Products That Truly Matter",
+     "t4": "By",
+     "t5": "/team/details",
+     "t6": "Daniel",
+     "t7": "– July 08, 2026",
+     "t8": "#",
+     "t9": "assets/imgs/pages/img-52.webp",
+     "t10": "orisa"
+    },
+    {
+     "t1": "marketing",
+     "t2": "/blog/details",
+     "t3": "Why Strong Visual Identity Is the Foundation of Modern Brands",
+     "t4": "By",
+     "t5": "/team/details",
+     "t6": "Emma",
+     "t7": "– July 17, 2026",
+     "t8": "#",
+     "t9": "assets/imgs/pages/img-53.webp",
+     "t10": "orisa"
+    }
+   ]
+  }
+ ],
+ "type": "about_7",
+ "label": "About: Insights & Inspiration Insights & Inspiration Ex",
+ "category": "about"
+}

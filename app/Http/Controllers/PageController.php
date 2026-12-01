@@ -20,16 +20,24 @@ class PageController extends Controller
             return redirect('/', 301);
         }
 
-        return $this->render(Page::where('slug', $slug)->where('slug', '!=', '_global')->firstOrFail());
+        return $this->render(Page::where('slug', $slug)->where('slug', '!=', '_global')->firstOrFail(), $slug === '404' ? 404 : 200);
     }
 
-    private function render(Page $page)
+    /** Branded 404 page (editable in the admin like any other page). */
+    public function notFound()
+    {
+        $page = Page::where('slug', '404')->first();
+
+        return $page ? $this->render($page, 404, true) : null;
+    }
+
+    private function render(Page $page, int $status = 200, bool $force = false)
     {
         $user = auth()->user();
         $preview = request()->boolean('preview') && $user?->hasPermission('pages.manage');
 
         // Drafts / unpublished / future-scheduled pages are invisible to the public (404, not 403).
-        abort_unless($page->isPublic() || $preview, 404);
+        abort_unless($force || $page->isPublic() || $preview, 404);
 
         $page->loadMissing('seo');
         $globalPage = Page::where('slug', '_global')->first();
@@ -51,11 +59,12 @@ class PageController extends Controller
         }
 
         return response()->view('layouts.app', [
+            'variant' => $page->template === 'inner' ? 'inner' : 'home',
             'page' => $page,
             'seo' => SeoService::forPage($page),
             'body' => $body,
             'globals' => $globals,
             'preview' => $preview,
-        ])->header('X-Robots-Tag', $preview ? 'noindex' : null);
+        ], $status)->header('X-Robots-Tag', $preview ? 'noindex' : null);
     }
 }

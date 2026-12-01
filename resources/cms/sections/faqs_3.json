@@ -1,0 +1,527 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "[ 01 ]",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "[ 01 ]",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "General Information",
+   "hint": "div.col-lg-4 > h3.reveal-text"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Heading",
+   "default": "Essential questions to understand who we are, what we do, and who we work with.",
+   "hint": "div.col-lg-4 > h4.h6"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Text",
+   "default": "1",
+   "hint": "div.box-number > span.at-faq-number"
+  },
+  {
+   "key": "s6",
+   "type": "text",
+   "label": "Button text",
+   "default": "What does your agency do?",
+   "hint": "div.at-faq-header > button.at-faq-button"
+  },
+  {
+   "key": "s7",
+   "type": "textarea",
+   "label": "Paragraph",
+   "default": "We help brands grow through strategy, design, and digital experiences that connect with people.",
+   "hint": "div.at-faq-body > p"
+  },
+  {
+   "key": "s8",
+   "type": "text",
+   "label": "Text",
+   "default": "[ 02 ]",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s9",
+   "type": "text",
+   "label": "Text",
+   "default": "[ 02 ]",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s10",
+   "type": "text",
+   "label": "Heading",
+   "default": "Services",
+   "hint": "div.col-lg-4 > h3.reveal-text"
+  },
+  {
+   "key": "s11",
+   "type": "text",
+   "label": "Heading",
+   "default": "and Solutions",
+   "hint": "div.col-lg-4 > h3.reveal-text"
+  },
+  {
+   "key": "s12",
+   "type": "text",
+   "label": "Heading",
+   "default": "Details about our AI solutions, consulting offerings, and system capabilities.",
+   "hint": "div.col-lg-4 > h4.h6"
+  },
+  {
+   "key": "s13",
+   "type": "text",
+   "label": "Text",
+   "default": "1",
+   "hint": "div.box-number > span.at-faq-number"
+  },
+  {
+   "key": "s14",
+   "type": "text",
+   "label": "Button text",
+   "default": "What services do you offer?",
+   "hint": "div.at-faq-header > button.at-faq-button"
+  },
+  {
+   "key": "s15",
+   "type": "textarea",
+   "label": "Paragraph",
+   "default": "We help brands grow through strategy, design, and digital experiences that connect with people.",
+   "hint": "div.at-faq-body > p"
+  },
+  {
+   "key": "s16",
+   "type": "text",
+   "label": "Text",
+   "default": "[ 03 ]",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s17",
+   "type": "text",
+   "label": "Text",
+   "default": "[ 03 ]",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s18",
+   "type": "text",
+   "label": "Heading",
+   "default": "Process & Collaboration",
+   "hint": "div.col-lg-4 > h3.reveal-text"
+  },
+  {
+   "key": "s19",
+   "type": "text",
+   "label": "Heading",
+   "default": "How we approach problems, execute projects, and collaborate with clients.",
+   "hint": "div.col-lg-4 > h4.h6"
+  },
+  {
+   "key": "s20",
+   "type": "text",
+   "label": "Text",
+   "default": "1",
+   "hint": "div.box-number > span.at-faq-number"
+  },
+  {
+   "key": "s21",
+   "type": "text",
+   "label": "Button text",
+   "default": "How do projects usually start?",
+   "hint": "div.at-faq-header > button.at-faq-button"
+  },
+  {
+   "key": "s22",
+   "type": "textarea",
+   "label": "Paragraph",
+   "default": "Projects begin with a discovery phase to understand objectives, data readiness, and system constraints.",
+   "hint": "div.at-faq-body > p"
+  },
+  {
+   "key": "s23",
+   "type": "text",
+   "label": "Text",
+   "default": "[ 04 ]",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s24",
+   "type": "text",
+   "label": "Text",
+   "default": "[ 04 ]",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s25",
+   "type": "text",
+   "label": "Heading",
+   "default": "Engagement",
+   "hint": "div.col-lg-4 > h3.reveal-text"
+  },
+  {
+   "key": "s26",
+   "type": "text",
+   "label": "Heading",
+   "default": "and Support",
+   "hint": "div.col-lg-4 > h3.reveal-text"
+  },
+  {
+   "key": "s27",
+   "type": "text",
+   "label": "Heading",
+   "default": "Post-launch support, maintenance, updates, and system optimization.",
+   "hint": "div.col-lg-4 > h4.h6"
+  },
+  {
+   "key": "s28",
+   "type": "text",
+   "label": "Text",
+   "default": "1",
+   "hint": "div.box-number > span.at-faq-number"
+  },
+  {
+   "key": "s29",
+   "type": "text",
+   "label": "Button text",
+   "default": "How do you price your services?",
+   "hint": "div.at-faq-header > button.at-faq-button"
+  },
+  {
+   "key": "s30",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Pricing is based on project scope, complexity, and engagement type.",
+   "hint": "div.at-faq-body > p"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (div.at-faq-item)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "2",
+     "hint": "div.box-number > span.at-faq-number"
+    },
+    {
+     "key": "t2",
+     "type": "hidden",
+     "label": "Hidden attribute: data-bs-target",
+     "default": "#collapseFaq1-2",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "data-bs-target"
+    },
+    {
+     "key": "t3",
+     "type": "hidden",
+     "label": "Hidden attribute: aria-controls",
+     "default": "collapseFaq1-2",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "aria-controls"
+    },
+    {
+     "key": "t4",
+     "type": "text",
+     "label": "Button text",
+     "default": "Who do you typically work with?",
+     "hint": "div.at-faq-header > button.at-faq-button"
+    },
+    {
+     "key": "t5",
+     "type": "hidden",
+     "label": "Hidden attribute: id",
+     "default": "collapseFaq1-2",
+     "hint": "div.accordion > div.at-faq-item > div",
+     "attr": "id"
+    },
+    {
+     "key": "t6",
+     "type": "text",
+     "label": "Paragraph",
+     "default": "We work with startups, growing businesses, and established brands across industries.",
+     "hint": "div.at-faq-body > p"
+    }
+   ],
+   "items": [
+    {
+     "t1": "2",
+     "t2": "#collapseFaq1-2",
+     "t3": "collapseFaq1-2",
+     "t4": "Who do you typically work with?",
+     "t5": "collapseFaq1-2",
+     "t6": "We work with startups, growing businesses, and established brands across industries."
+    },
+    {
+     "t1": "3",
+     "t2": "#collapseFaq1-3",
+     "t3": "collapseFaq1-3",
+     "t4": "Are you a full-service creative agency?",
+     "t5": "collapseFaq1-3",
+     "t6": "Yes, we provide end-to-end services from strategy to execution."
+    },
+    {
+     "t1": "4",
+     "t2": "#collapseFaq1-4",
+     "t3": "collapseFaq1-4",
+     "t4": "Do you work with international clients?",
+     "t5": "collapseFaq1-4",
+     "t6": "Yes, we collaborate with clients worldwide across different time zones."
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "label": "Repeating items (div.at-faq-item)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "2",
+     "hint": "div.box-number > span.at-faq-number"
+    },
+    {
+     "key": "t2",
+     "type": "hidden",
+     "label": "Hidden attribute: data-bs-target",
+     "default": "#collapseFaq2-2",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "data-bs-target"
+    },
+    {
+     "key": "t3",
+     "type": "hidden",
+     "label": "Hidden attribute: aria-controls",
+     "default": "collapseFaq2-2",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "aria-controls"
+    },
+    {
+     "key": "t4",
+     "type": "text",
+     "label": "Button text",
+     "default": "Do you offer custom solutions?",
+     "hint": "div.at-faq-header > button.at-faq-button"
+    },
+    {
+     "key": "t5",
+     "type": "hidden",
+     "label": "Hidden attribute: id",
+     "default": "collapseFaq2-2",
+     "hint": "div.accordion > div.at-faq-item > div",
+     "attr": "id"
+    },
+    {
+     "key": "t6",
+     "type": "text",
+     "label": "Paragraph",
+     "default": "Yes, every solution is tailored to each client’s goals and needs.",
+     "hint": "div.at-faq-body > p"
+    }
+   ],
+   "items": [
+    {
+     "t1": "2",
+     "t2": "#collapseFaq2-2",
+     "t3": "collapseFaq2-2",
+     "t4": "Do you offer custom solutions?",
+     "t5": "collapseFaq2-2",
+     "t6": "Yes, every solution is tailored to each client’s goals and needs."
+    },
+    {
+     "t1": "3",
+     "t2": "#collapseFaq2-3",
+     "t3": "collapseFaq2-3",
+     "t4": "Can you handle both design and development?",
+     "t5": "collapseFaq2-3",
+     "t6": "Yes, our team covers both design and full-stack development."
+    },
+    {
+     "t1": "4",
+     "t2": "#collapseFaq2-4",
+     "t3": "collapseFaq2-4",
+     "t4": "Do you work on one-time projects or ongoing partnerships?",
+     "t5": "collapseFaq2-4",
+     "t6": "We offer both one-time projects and long-term collaborations."
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "label": "Repeating items (div.at-faq-item)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "2",
+     "hint": "div.box-number > span.at-faq-number"
+    },
+    {
+     "key": "t2",
+     "type": "hidden",
+     "label": "Hidden attribute: data-bs-target",
+     "default": "#collapseFaq3-2",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "data-bs-target"
+    },
+    {
+     "key": "t3",
+     "type": "hidden",
+     "label": "Hidden attribute: aria-controls",
+     "default": "collapseFaq3-2",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "aria-controls"
+    },
+    {
+     "key": "t4",
+     "type": "text",
+     "label": "Button text",
+     "default": "How do you communicate during a project?",
+     "hint": "div.at-faq-header > button.at-faq-button"
+    },
+    {
+     "key": "t5",
+     "type": "hidden",
+     "label": "Hidden attribute: id",
+     "default": "collapseFaq3-2",
+     "hint": "div.accordion > div.at-faq-item > div",
+     "attr": "id"
+    },
+    {
+     "key": "t6",
+     "type": "text",
+     "label": "Paragraph",
+     "default": "We communicate regularly through meetings, emails, and project tools.",
+     "hint": "div.at-faq-body > p"
+    }
+   ],
+   "items": [
+    {
+     "t1": "2",
+     "t2": "#collapseFaq3-2",
+     "t3": "collapseFaq3-2",
+     "t4": "How do you communicate during a project?",
+     "t5": "collapseFaq3-2",
+     "t6": "We communicate regularly through meetings, emails, and project tools."
+    },
+    {
+     "t1": "3",
+     "t2": "#collapseFaq3-3",
+     "t3": "collapseFaq3-3",
+     "t4": "How long does a typical project take?",
+     "t5": "collapseFaq3-3",
+     "t6": "Timelines vary based on scope, but most projects take 4–12 weeks."
+    },
+    {
+     "t1": "4",
+     "t2": "#collapseFaq3-4",
+     "t3": "collapseFaq3-4",
+     "t4": "Can the scope change during development?",
+     "t5": "collapseFaq3-4",
+     "t6": "Yes, scope changes are managed through a clear change process."
+    }
+   ]
+  },
+  {
+   "key": "g4",
+   "label": "Repeating items (div.at-faq-item)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "2",
+     "hint": "div.box-number > span.at-faq-number"
+    },
+    {
+     "key": "t2",
+     "type": "hidden",
+     "label": "Hidden attribute: data-bs-target",
+     "default": "#collapseFaq4-2",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "data-bs-target"
+    },
+    {
+     "key": "t3",
+     "type": "hidden",
+     "label": "Hidden attribute: aria-controls",
+     "default": "collapseFaq4-2",
+     "hint": "div.at-faq-item > div.at-faq-header > button",
+     "attr": "aria-controls"
+    },
+    {
+     "key": "t4",
+     "type": "text",
+     "label": "Button text",
+     "default": "Do you offer fixed or hourly pricing?",
+     "hint": "div.at-faq-header > button.at-faq-button"
+    },
+    {
+     "key": "t5",
+     "type": "hidden",
+     "label": "Hidden attribute: id",
+     "default": "collapseFaq4-2",
+     "hint": "div.accordion > div.at-faq-item > div",
+     "attr": "id"
+    },
+    {
+     "key": "t6",
+     "type": "text",
+     "label": "Paragraph",
+     "default": "We offer both fixed-price and hourly engagement models.",
+     "hint": "div.at-faq-body > p"
+    }
+   ],
+   "items": [
+    {
+     "t1": "2",
+     "t2": "#collapseFaq4-2",
+     "t3": "collapseFaq4-2",
+     "t4": "Do you offer fixed or hourly pricing?",
+     "t5": "collapseFaq4-2",
+     "t6": "We offer both fixed-price and hourly engagement models."
+    },
+    {
+     "t1": "3",
+     "t2": "#collapseFaq4-3",
+     "t3": "collapseFaq4-3",
+     "t4": "Is there a minimum project size?",
+     "t5": "collapseFaq4-3",
+     "t6": "Yes, minimum project scope depends on service requirements."
+    },
+    {
+     "t1": "4",
+     "t2": "#collapseFaq4-4",
+     "t3": "collapseFaq4-4",
+     "t4": "Do you provide support after launch?",
+     "t5": "collapseFaq4-4",
+     "t6": "Yes, we offer ongoing support and maintenance options."
+    }
+   ]
+  }
+ ],
+ "type": "faqs_3",
+ "label": "FAQs: General Information Essential questions to under",
+ "category": "faqs"
+}

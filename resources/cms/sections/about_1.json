@@ -1,0 +1,127 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "About Us",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "About Us",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "We are a creative digital agency shaping meaningful experiences",
+   "hint": "div.col-lg-7 > h2.section-title"
+  },
+  {
+   "key": "s4",
+   "type": "textarea",
+   "label": "Heading",
+   "default": "We blend strategy, creativity, and technology to help brands grow, connect, and stand out in an ever-evolving digital world.",
+   "hint": "div.col-lg-5 > h3.h6"
+  },
+  {
+   "key": "s5",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/template/avatar/avatar-14.webp",
+   "hint": "div.sec-2-home-5__avatars-row > div.sec-2-home-5__avatar-sm > img"
+  },
+  {
+   "key": "s6",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.sec-2-home-5__avatars-row > div.sec-2-home-5__avatar-sm > img"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (div.sec-2-home-5__avatar-sm)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/template/avatar/avatar-10.webp",
+     "hint": "div.sec-2-home-5__avatars-row > div.sec-2-home-5__avatar-sm > img"
+    },
+    {
+     "key": "t2",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.sec-2-home-5__avatars-row > div.sec-2-home-5__avatar-sm > img"
+    }
+   ],
+   "items": [
+    {
+     "t1": "assets/imgs/template/avatar/avatar-10.webp",
+     "t2": "orisa"
+    },
+    {
+     "t1": "assets/imgs/template/avatar/avatar-11.webp",
+     "t2": "orisa"
+    },
+    {
+     "t1": "assets/imgs/template/avatar/avatar-12.webp",
+     "t2": "orisa"
+    },
+    {
+     "t1": "assets/imgs/template/avatar/avatar-13.webp",
+     "t2": "orisa"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "label": "Repeating items (div.swiper-slide)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/pages/img-117.webp",
+     "hint": "div.swiper-slide > div.about-me-slider-thumb > img"
+    },
+    {
+     "key": "t2",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.swiper-slide > div.about-me-slider-thumb > img"
+    }
+   ],
+   "items": [
+    {
+     "t1": "assets/imgs/pages/img-117.webp",
+     "t2": "orisa"
+    },
+    {
+     "t1": "assets/imgs/pages/img-118.webp",
+     "t2": "orisa"
+    },
+    {
+     "t1": "assets/imgs/pages/img-119.webp",
+     "t2": "orisa"
+    },
+    {
+     "t1": "assets/imgs/pages/img-120.webp",
+     "t2": "orisa"
+    }
+   ]
+  }
+ ],
+ "type": "about_1",
+ "label": "About: About Us About Us We are a creative digital agen",
+ "category": "about"
+}

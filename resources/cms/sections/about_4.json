@@ -1,0 +1,166 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Heading",
+   "default": "Awards.",
+   "hint": "div.col-lg-3 > h2.h1"
+  },
+  {
+   "key": "s2",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/portfolio",
+   "hint": "div.col-lg-3 > div.at-btn-group > a"
+  },
+  {
+   "key": "s3",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/portfolio",
+   "hint": "div.col-lg-3 > div.at-btn-group > a"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Link text",
+   "default": "View All Awards",
+   "hint": "div.at-btn-group > a.at-btn"
+  },
+  {
+   "key": "s5",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/portfolio",
+   "hint": "div.col-lg-3 > div.at-btn-group > a"
+  },
+  {
+   "key": "s6",
+   "type": "textarea",
+   "label": "Heading",
+   "default": "Orisa is a digital agency creating impactful digital experiences. We think like strategists and execute with clarity, creativity, and performance.",
+   "hint": "div.content > h5.revert-text"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (div.card-award)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "hidden",
+     "label": "Hidden attribute: data-img-award",
+     "default": "assets/imgs/pages/img-40-lg.webp",
+     "hint": "div.row > div.col-12 > div",
+     "attr": "data-img-award"
+    },
+    {
+     "key": "t2",
+     "type": "url",
+     "label": "Link URL",
+     "default": "https://csswinner.com",
+     "hint": "div.col-12 > div.card-award > a"
+    },
+    {
+     "key": "t3",
+     "type": "text",
+     "label": "Text",
+     "default": "[ 19 Oct 2024 ]",
+     "hint": "a.card-award-link > span.card-award-date"
+    },
+    {
+     "key": "t4",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/pages/img-40.webp",
+     "hint": "div.card-award-content > div.card-award-image > img"
+    },
+    {
+     "key": "t5",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "Award",
+     "hint": "div.card-award-content > div.card-award-image > img"
+    },
+    {
+     "key": "t6",
+     "type": "text",
+     "label": "Heading",
+     "default": "Best Web Design Agency",
+     "hint": "div.card-award-content > h3.h6"
+    },
+    {
+     "key": "t7",
+     "type": "text",
+     "label": "Heading",
+     "default": "Web Excellence Awards",
+     "hint": "a.card-award-link > h4.h6"
+    },
+    {
+     "key": "t8",
+     "type": "text",
+     "label": "Text",
+     "default": "csswinner.com",
+     "hint": "div.card-award-meta > span.card-award-url"
+    }
+   ],
+   "items": [
+    {
+     "t1": "assets/imgs/pages/img-40-lg.webp",
+     "t2": "https://csswinner.com",
+     "t3": "[ 19 Oct 2024 ]",
+     "t4": "assets/imgs/pages/img-40.webp",
+     "t5": "Award",
+     "t6": "Best Web Design Agency",
+     "t7": "Web Excellence Awards",
+     "t8": "csswinner.com"
+    },
+    {
+     "t1": "assets/imgs/pages/img-41-lg.webp",
+     "t2": "https://globaldigitalawards.com",
+     "t3": "[ 12 Feb 2026 ]",
+     "t4": "assets/imgs/pages/img-41.webp",
+     "t5": "Award",
+     "t6": "Digital Agency of the Year",
+     "t7": "Global Digital Excellence Awards",
+     "t8": "globaldigitalawards.com"
+    },
+    {
+     "t1": "assets/imgs/pages/img-42-lg.webp",
+     "t2": "https://digital-awards.org",
+     "t3": "[ 08 Aug 2025 ]",
+     "t4": "assets/imgs/pages/img-42.webp",
+     "t5": "Award",
+     "t6": "Innovation in Digital Experience",
+     "t7": "International Digital Awards",
+     "t8": "digital-awards.org"
+    },
+    {
+     "t1": "assets/imgs/pages/img-43-lg.webp",
+     "t2": "https://thedrum.com",
+     "t3": "[ 19 Oct 2024 ]",
+     "t4": "assets/imgs/pages/img-43.webp",
+     "t5": "Award",
+     "t6": "Best Integrated Digital Campaign",
+     "t7": "Drum Awards",
+     "t8": "thedrum.com"
+    },
+    {
+     "t1": "assets/imgs/pages/img-44-lg.webp",
+     "t2": "https://clutch.co",
+     "t3": "[ 03 Apr 2026 ]",
+     "t4": "assets/imgs/pages/img-44.webp",
+     "t5": "Award",
+     "t6": "Growth-Driven Digital Agency",
+     "t7": "Clutch Leaders Awards",
+     "t8": "clutch.co"
+    }
+   ]
+  }
+ ],
+ "type": "about_4",
+ "label": "About: View All Awards",
+ "category": "about"
+}

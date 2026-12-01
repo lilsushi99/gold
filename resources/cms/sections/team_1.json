@@ -1,0 +1,64 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Heading",
+   "default": "Orisa Studio",
+   "hint": "div.col-lg-9 > h1.section-title"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "®",
+   "hint": "h1.section-title > sup"
+  },
+  {
+   "key": "s3",
+   "type": "url",
+   "label": "Link URL",
+   "default": "mailto:hello@orisa.com",
+   "hint": "div.col-lg-3 > h2.h5 > a"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Link text",
+   "default": "hello@orisa.com",
+   "hint": "h2.h5 > a.text-decoration-none"
+  },
+  {
+   "key": "s5",
+   "type": "url",
+   "label": "Link URL",
+   "default": "tel:+2125557398",
+   "hint": "div.col-lg-3 > h3.h6 > a"
+  },
+  {
+   "key": "s6",
+   "type": "text",
+   "label": "Link text",
+   "default": "(212) 555-7398",
+   "hint": "h3.h6 > a.text-decoration-none"
+  },
+  {
+   "key": "s7",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-153.webp",
+   "hint": "div.sec-1-services > div.at-banner-thumb > img"
+  },
+  {
+   "key": "s8",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.sec-1-services > div.at-banner-thumb > img"
+  }
+ ],
+ "groups": [],
+ "type": "team_1",
+ "label": "Team: Orisa Studio",
+ "category": "team"
+}

@@ -1,0 +1,332 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/noise.gif",
+   "hint": "div.container-2200 > div.home-2-section-12 > div"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "price & plans",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Text",
+   "default": "price & plans",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Heading",
+   "default": "Strategic pricing plans built to align digital efforts with your business goals",
+   "hint": "div.col-lg-8 > h2.h3"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Text",
+   "default": "Personal",
+   "hint": "div.change-price-plan > span.price-plan-toggle-label"
+  },
+  {
+   "key": "s6",
+   "type": "text",
+   "label": "Text",
+   "default": "Business",
+   "hint": "div.change-price-plan > span.price-plan-toggle-label"
+  },
+  {
+   "key": "s7",
+   "type": "text",
+   "label": "Heading",
+   "default": "Starter",
+   "hint": "div.home-2-pricing-card__body > h3.h4"
+  },
+  {
+   "key": "s8",
+   "type": "text",
+   "label": "Text",
+   "default": "$1,200",
+   "hint": "div.home-2-pricing-card__price > span.home-2-pricing-card__price-value"
+  },
+  {
+   "key": "s9",
+   "type": "text",
+   "label": "Text",
+   "default": "/monthly",
+   "hint": "div.home-2-pricing-card__price > span.home-2-pricing-card__price-period"
+  },
+  {
+   "key": "s10",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "A solid digital foundation focused on clarity, usability, and performance essentials.",
+   "hint": "div.home-2-pricing-card__body > p.home-2-pricing-card__desc"
+  },
+  {
+   "key": "s11",
+   "type": "text",
+   "label": "Text",
+   "default": "Get Started",
+   "hint": "span > span.text-1"
+  },
+  {
+   "key": "s12",
+   "type": "text",
+   "label": "Text",
+   "default": "Get Started",
+   "hint": "span > span.text-2"
+  },
+  {
+   "key": "s13",
+   "type": "text",
+   "label": "Text",
+   "default": "Most popular",
+   "hint": "div.home-2-pricing-card > span.home-2-pricing-card__badge"
+  },
+  {
+   "key": "s14",
+   "type": "text",
+   "label": "Heading",
+   "default": "Growth",
+   "hint": "div.home-2-pricing-card__body > h3.h4"
+  },
+  {
+   "key": "s15",
+   "type": "text",
+   "label": "Text",
+   "default": "$2,800",
+   "hint": "div.home-2-pricing-card__price > span.home-2-pricing-card__price-value"
+  },
+  {
+   "key": "s16",
+   "type": "text",
+   "label": "Text",
+   "default": "/monthly",
+   "hint": "div.home-2-pricing-card__price > span.home-2-pricing-card__price-period"
+  },
+  {
+   "key": "s17",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "A performance-driven plan to accelerate acquisition and conversion.",
+   "hint": "div.home-2-pricing-card__body > p.home-2-pricing-card__desc"
+  },
+  {
+   "key": "s18",
+   "type": "text",
+   "label": "Text",
+   "default": "Choose Growth",
+   "hint": "span > span.text-1"
+  },
+  {
+   "key": "s19",
+   "type": "text",
+   "label": "Text",
+   "default": "Choose Growth",
+   "hint": "span > span.text-2"
+  },
+  {
+   "key": "s20",
+   "type": "text",
+   "label": "Heading",
+   "default": "Scale",
+   "hint": "div.home-2-pricing-card__body > h3.h4"
+  },
+  {
+   "key": "s21",
+   "type": "text",
+   "label": "Text",
+   "default": "$3,600",
+   "hint": "div.home-2-pricing-card__price > span.home-2-pricing-card__price-value"
+  },
+  {
+   "key": "s22",
+   "type": "text",
+   "label": "Text",
+   "default": "/monthly",
+   "hint": "div.home-2-pricing-card__price > span.home-2-pricing-card__price-period"
+  },
+  {
+   "key": "s23",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "A long-term digital partnership for sustainable growth at scale.",
+   "hint": "div.home-2-pricing-card__body > p.home-2-pricing-card__desc"
+  },
+  {
+   "key": "s24",
+   "type": "text",
+   "label": "Text",
+   "default": "Scale Your Business",
+   "hint": "span > span.text-1"
+  },
+  {
+   "key": "s25",
+   "type": "text",
+   "label": "Text",
+   "default": "Scale Your Business",
+   "hint": "span > span.text-2"
+  },
+  {
+   "key": "s26",
+   "type": "text",
+   "label": "Heading",
+   "default": "Need custom pricing?",
+   "hint": "div > h4.h6"
+  },
+  {
+   "key": "s27",
+   "type": "textarea",
+   "label": "Paragraph",
+   "default": "Tell us about your goals, challenges, and timeline. We’ll craft a tailored digital solution that fits your needs and budget.",
+   "hint": "div > p.fz-font-lg"
+  },
+  {
+   "key": "s28",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/contact",
+   "hint": "div.row > div.col-xxl-2 > a"
+  },
+  {
+   "key": "s29",
+   "type": "text",
+   "label": "Link text",
+   "default": "Contact Us",
+   "hint": "div.col-xxl-2 > a.text-decoration-underline"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (li)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "List item",
+     "default": "Digital strategy setup",
+     "hint": "ul.home-2-pricing-card__features > li"
+    }
+   ],
+   "items": [
+    {
+     "t1": "Digital strategy setup"
+    },
+    {
+     "t1": "Digital audit & Insights"
+    },
+    {
+     "t1": "Positioning & Messaging"
+    },
+    {
+     "t1": "SEO & Technical setup"
+    },
+    {
+     "t1": "Analytics tracking"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "label": "Repeating items (li)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "List item",
+     "default": "Growth strategy",
+     "hint": "ul.home-2-pricing-card__features > li"
+    }
+   ],
+   "items": [
+    {
+     "t1": "Growth strategy"
+    },
+    {
+     "t1": "Conversion optimization"
+    },
+    {
+     "t1": "SEO & Content performance"
+    },
+    {
+     "t1": "Campaign setup & Reporting"
+    },
+    {
+     "t1": "Advance analytics tracking"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "label": "Repeating items (li)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "List item",
+     "default": "Full strategy & execution",
+     "hint": "ul.home-2-pricing-card__features > li"
+    }
+   ],
+   "items": [
+    {
+     "t1": "Full strategy & execution"
+    },
+    {
+     "t1": "Dedicated success manager"
+    },
+    {
+     "t1": "Advanced SEO & content"
+    },
+    {
+     "t1": "Multi-channel campaigns"
+    },
+    {
+     "t1": "Custom reporting & insights"
+    }
+   ]
+  },
+  {
+   "key": "g4",
+   "label": "Repeating items (p.h6)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "url",
+     "label": "Link URL",
+     "default": "mailto:hello@orisa.com",
+     "hint": "div.col-xxl-2 > p.h6 > a"
+    },
+    {
+     "key": "t2",
+     "type": "text",
+     "label": "Link text",
+     "default": "hello@orisa.com",
+     "hint": "p.h6 > a"
+    }
+   ],
+   "items": [
+    {
+     "t1": "mailto:hello@orisa.com",
+     "t2": "hello@orisa.com"
+    },
+    {
+     "t1": "tel:2125557398",
+     "t2": "(212) 555-7398"
+    }
+   ]
+  }
+ ],
+ "type": "services_4",
+ "label": "Services: Strategic pricing plans built to align digital e",
+ "category": "services"
+}

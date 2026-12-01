@@ -1,0 +1,155 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Heading",
+   "default": "Browse by topic",
+   "hint": "div.col-12 > h3"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "[01]",
+   "hint": "div.at-service-card-number > span.h6"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Link text",
+   "default": "Overview",
+   "hint": "h4.mt-3 > a"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Essential questions to understand who we are, what we do, and who we work with.",
+   "hint": "div.at-service-card-description > p.mb-0"
+  },
+  {
+   "key": "s5",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-161.webp",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s6",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s7",
+   "type": "text",
+   "label": "Text",
+   "default": "[02]",
+   "hint": "div.at-service-card-number > span.h6"
+  },
+  {
+   "key": "s8",
+   "type": "text",
+   "label": "Link text",
+   "default": "Services",
+   "hint": "h4.mt-3 > a"
+  },
+  {
+   "key": "s9",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Details about our solutions, consulting offerings, and system capabilities.",
+   "hint": "div.at-service-card-description > p.mb-0"
+  },
+  {
+   "key": "s10",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-162.webp",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s11",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s12",
+   "type": "text",
+   "label": "Text",
+   "default": "[03]",
+   "hint": "div.at-service-card-number > span.h6"
+  },
+  {
+   "key": "s13",
+   "type": "text",
+   "label": "Link text",
+   "default": "Process",
+   "hint": "h4.mt-3 > a"
+  },
+  {
+   "key": "s14",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "How we approach problems, execute projects, and collaborate with clients.",
+   "hint": "div.at-service-card-description > p.mb-0"
+  },
+  {
+   "key": "s15",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-163.webp",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s16",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s17",
+   "type": "text",
+   "label": "Text",
+   "default": "[04]",
+   "hint": "div.at-service-card-number > span.h6"
+  },
+  {
+   "key": "s18",
+   "type": "text",
+   "label": "Link text",
+   "default": "Support",
+   "hint": "h4.mt-3 > a"
+  },
+  {
+   "key": "s19",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Post-launch support, maintenance, updates, and system optimization.",
+   "hint": "div.at-service-card-description > p.mb-0"
+  },
+  {
+   "key": "s20",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-164.webp",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s21",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  }
+ ],
+ "groups": [],
+ "type": "faqs_2",
+ "label": "FAQs: Browse by topic",
+ "category": "faqs"
+}

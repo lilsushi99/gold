@@ -1,0 +1,57 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "Frequently Asked Questions",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "Frequently Asked Questions",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "Join the community with more than 12k+ topics already created",
+   "hint": "div.col-xxl-5 > h4.section-title"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Professional support team will solve your problem.",
+   "hint": "div.col-xxl-5 > p.neutral-600"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Placeholder",
+   "default": "Your question...",
+   "hint": "div.col-xxl-5 > div.input-subscribe > input"
+  },
+  {
+   "key": "s6",
+   "type": "text",
+   "label": "Text",
+   "default": "Find the answer",
+   "hint": "span > span.text-1"
+  },
+  {
+   "key": "s7",
+   "type": "text",
+   "label": "Text",
+   "default": "Find the answer",
+   "hint": "span > span.text-2"
+  }
+ ],
+ "groups": [],
+ "type": "faqs_1",
+ "label": "FAQs: Frequently Asked Questions Frequently Asked Ques",
+ "category": "faqs"
+}

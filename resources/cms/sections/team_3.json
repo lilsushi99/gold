@@ -1,0 +1,263 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "Testimonials",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "Testimonials",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "Insights from Industry Partners",
+   "hint": "div.col-xxl-5 > h2.reveal-text"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "245 Fifth Avenue, Suite 1800",
+   "hint": "div.d-flex > p.h6"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "New York, NY 10016, USA",
+   "hint": "div.d-flex > p.h6"
+  },
+  {
+   "key": "s6",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "CTO",
+   "hint": "div.bg-neutral-0 > p.h6"
+  },
+  {
+   "key": "s7",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "NexusTech",
+   "hint": "div.bg-neutral-0 > p.h6"
+  },
+  {
+   "key": "s8",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/template/avatar/avatar-10.webp",
+   "hint": "div.pt-30 > div.sec-2-home-5__avatar-sm > img"
+  },
+  {
+   "key": "s9",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.pt-30 > div.sec-2-home-5__avatar-sm > img"
+  },
+  {
+   "key": "s10",
+   "type": "textarea",
+   "label": "Quote",
+   "default": "\"Orisa doesn't just build models; he builds engines for growth. His ability to deploy complex architectures with 99.9% reliability is what sets his work apart.\"",
+   "hint": "div.pt-30 > blockquote.neutral-500"
+  },
+  {
+   "key": "s11",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Lead Architect",
+   "hint": "div.bg-neutral-0 > p.h6"
+  },
+  {
+   "key": "s12",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "FlowData",
+   "hint": "div.bg-neutral-0 > p.h6"
+  },
+  {
+   "key": "s13",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/template/avatar/avatar-12.webp",
+   "hint": "div.pt-30 > div.sec-2-home-5__avatar-sm > img"
+  },
+  {
+   "key": "s14",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.pt-30 > div.sec-2-home-5__avatar-sm > img"
+  },
+  {
+   "key": "s15",
+   "type": "textarea",
+   "label": "Quote",
+   "default": "\"From start to finish, the transition from raw data to a production-ready API was seamless. The efficiency gains in our pipeline exceeded all expectations.\"",
+   "hint": "div.pt-30 > blockquote.neutral-500"
+  },
+  {
+   "key": "s16",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Head of AI",
+   "hint": "div.bg-neutral-0 > p.h6"
+  },
+  {
+   "key": "s17",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Synthetix Systems",
+   "hint": "div.bg-neutral-0 > p.h6"
+  },
+  {
+   "key": "s18",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/template/avatar/avatar-16.webp",
+   "hint": "div.pt-30 > div.sec-2-home-5__avatar-sm > img"
+  },
+  {
+   "key": "s19",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.pt-30 > div.sec-2-home-5__avatar-sm > img"
+  },
+  {
+   "key": "s20",
+   "type": "textarea",
+   "label": "Quote",
+   "default": "\"Orisa possesses a rare architectural intuition. He successfully optimized our legacy neural networks, reducing latency by 40% without compromising on model accuracy.\"",
+   "hint": "div.pt-30 > blockquote.neutral-500"
+  },
+  {
+   "key": "s21",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-112.webp",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s22",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s23",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Real-world experience through projects.",
+   "hint": "div.team-card-content > p.h6"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (p.h6)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "url",
+     "label": "Link URL",
+     "default": "tel:+2125557398",
+     "hint": "div > p.h6 > a"
+    },
+    {
+     "key": "t2",
+     "type": "text",
+     "label": "Link text",
+     "default": "+212-555-7398",
+     "hint": "p.h6 > a"
+    }
+   ],
+   "items": [
+    {
+     "t1": "tel:+2125557398",
+     "t2": "+212-555-7398"
+    },
+    {
+     "t1": "mailto:hello@orisa.com",
+     "t2": "hello@orisa.com"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "label": "Repeating items (span)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "Marcus Thorne",
+     "hint": "h3.h6 > span"
+    }
+   ],
+   "items": [
+    {
+     "t1": "Marcus Thorne"
+    },
+    {
+     "t1": "+"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "label": "Repeating items (span)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "Sarah Jenkins",
+     "hint": "h3.h6 > span"
+    }
+   ],
+   "items": [
+    {
+     "t1": "Sarah Jenkins"
+    },
+    {
+     "t1": "+"
+    }
+   ]
+  },
+  {
+   "key": "g4",
+   "label": "Repeating items (span)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "Elena Rossi",
+     "hint": "h3.h6 > span"
+    }
+   ],
+   "items": [
+    {
+     "t1": "Elena Rossi"
+    },
+    {
+     "t1": "+"
+    }
+   ]
+  }
+ ],
+ "type": "team_3",
+ "label": "Team: Testimonials Testimonials Insights from Industry",
+ "category": "team"
+}

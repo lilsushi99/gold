@@ -8,7 +8,11 @@ from lxml import html as LH, etree
 orig_path, url = sys.argv[1], sys.argv[2]
 base = re.match(r'(https?://[^/]+)', url).group(1)
 orig = LH.fromstring(open(orig_path, encoding='utf-8').read())
-rend = LH.fromstring(urllib.request.urlopen(url, timeout=30).read().decode())
+try:
+    _raw = urllib.request.urlopen(url, timeout=30).read().decode()
+except urllib.error.HTTPError as _e:
+    _raw = _e.read().decode()                       # pages like 404 legitimately return an error status
+rend = LH.fromstring(_raw)
 
 URLMAP = {'index.html': '/', 'about-1.html': '/about', 'services-1.html': '/services', 'services-details.html': '/services/details',
           'portfolio-1.html': '/portfolio', 'portfolio-details-1.html': '/portfolio/details', 'archive-1.html': '/blog',

@@ -1,0 +1,224 @@
+{
+ "slots": [],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (div.col-lg-4)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "hidden",
+     "label": "Hidden attribute: data-speed",
+     "default": "-0.1",
+     "hint": "div.row > div.col-lg-4 > div",
+     "attr": "data-speed"
+    },
+    {
+     "key": "t2",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "div.at-gallery-item-wrapper > div.at-gallery-item > a"
+    },
+    {
+     "key": "t3",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/pages/img-140.webp",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t4",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t5",
+     "type": "hidden",
+     "label": "Hidden attribute: class",
+     "default": "at-gallery-item mb-30",
+     "hint": "div.col-lg-4 > div.at-gallery-item-wrapper > div",
+     "attr": "class"
+    },
+    {
+     "key": "t6",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "div.at-gallery-item-wrapper > div.at-gallery-item > a"
+    },
+    {
+     "key": "t7",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/pages/img-142.webp",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t8",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t9",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "div.at-gallery-item-wrapper > div.at-gallery-item > a"
+    },
+    {
+     "key": "t10",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/pages/img-143.webp",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t11",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t12",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "div.at-gallery-item-wrapper > div.at-gallery-item > a"
+    },
+    {
+     "key": "t13",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/pages/img-141.webp",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t14",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t15",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "div.at-gallery-item-wrapper > div.at-gallery-item > a"
+    },
+    {
+     "key": "t16",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/pages/img-140.webp",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t17",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t18",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "div.at-gallery-item-wrapper > div.at-gallery-item > a"
+    },
+    {
+     "key": "t19",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/pages/img-139.webp",
+     "hint": "div.at-gallery-item > a > img"
+    },
+    {
+     "key": "t20",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.at-gallery-item > a > img"
+    }
+   ],
+   "items": [
+    {
+     "t1": "-0.1",
+     "t2": "#",
+     "t3": "assets/imgs/pages/img-140.webp",
+     "t4": "orisa",
+     "t5": "at-gallery-item mb-30",
+     "t6": "#",
+     "t7": "assets/imgs/pages/img-142.webp",
+     "t8": "orisa",
+     "t9": "#",
+     "t10": "assets/imgs/pages/img-143.webp",
+     "t11": "orisa",
+     "t12": "#",
+     "t13": "assets/imgs/pages/img-141.webp",
+     "t14": "orisa",
+     "t15": "#",
+     "t16": "assets/imgs/pages/img-140.webp",
+     "t17": "orisa",
+     "t18": "#",
+     "t19": "assets/imgs/pages/img-139.webp",
+     "t20": "orisa"
+    },
+    {
+     "t1": "0.8",
+     "t2": "#",
+     "t3": "assets/imgs/pages/img-147.webp",
+     "t4": "orisa",
+     "t5": "at-gallery-item mb-30",
+     "t6": "#",
+     "t7": "assets/imgs/pages/img-144.webp",
+     "t8": "orisa",
+     "t9": "#",
+     "t10": "assets/imgs/pages/img-145.webp",
+     "t11": "orisa",
+     "t12": "#",
+     "t13": "assets/imgs/pages/img-146.webp",
+     "t14": "orisa",
+     "t15": "#",
+     "t16": "assets/imgs/pages/img-148.webp",
+     "t17": "orisa",
+     "t18": "#",
+     "t19": "assets/imgs/pages/img-149.webp",
+     "t20": "orisa"
+    },
+    {
+     "t1": "-0.1",
+     "t2": "#",
+     "t3": "assets/imgs/pages/img-126.webp",
+     "t4": "orisa",
+     "t5": " at-gallery-item mb-30",
+     "t6": "#",
+     "t7": "assets/imgs/pages/img-146.webp",
+     "t8": "orisa",
+     "t9": "#",
+     "t10": "assets/imgs/pages/img-147.webp",
+     "t11": "orisa",
+     "t12": "#",
+     "t13": "assets/imgs/pages/img-5.webp",
+     "t14": "orisa",
+     "t15": "#",
+     "t16": "assets/imgs/pages/img-150.webp",
+     "t17": "orisa",
+     "t18": "#",
+     "t19": "assets/imgs/pages/img-151.webp",
+     "t20": "orisa"
+    }
+   ]
+  }
+ ],
+ "type": "services_3",
+ "label": "Services: Section 3",
+ "category": "services"
+}

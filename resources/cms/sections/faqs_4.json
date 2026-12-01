@@ -1,0 +1,57 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Heading",
+   "default": "Still have a questions?",
+   "hint": "div.col-lg-6 > h4"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "If you cannot find answer to your question in our FAQ, you can always contact us.",
+   "hint": "div.col-lg-6 > p.fz-font-lg"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "We wil answer to you shortly! Meet our Support team",
+   "hint": "div.col-lg-6 > p.fz-font-lg"
+  },
+  {
+   "key": "s4",
+   "type": "url",
+   "label": "Link URL",
+   "default": "mailto:hello@orisa.com",
+   "hint": "div.col-lg-6 > h5.mt-40 > a"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Link text",
+   "default": "hello@orisa.com",
+   "hint": "h5.mt-40 > a"
+  },
+  {
+   "key": "s6",
+   "type": "url",
+   "label": "Link URL",
+   "default": "tel:+2125557398",
+   "hint": "div.col-lg-6 > h6 > a"
+  },
+  {
+   "key": "s7",
+   "type": "text",
+   "label": "Link text",
+   "default": "(212) 555-7398",
+   "hint": "h6 > a"
+  }
+ ],
+ "groups": [],
+ "type": "faqs_4",
+ "label": "FAQs: Still have a questions",
+ "category": "faqs"
+}

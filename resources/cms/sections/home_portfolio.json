@@ -134,20 +134,41 @@
     },
     {
      "key": "t7",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "ul.d-flex > li > a"
+    },
+    {
+     "key": "t8",
      "type": "text",
      "label": "Link text",
      "default": "Branding",
      "hint": "li > a"
     },
     {
-     "key": "t8",
+     "key": "t9",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "ul.d-flex > li > a"
+    },
+    {
+     "key": "t10",
      "type": "text",
      "label": "Link text",
      "default": "Web Design",
      "hint": "li > a"
     },
     {
-     "key": "t9",
+     "key": "t11",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "ul.d-flex > li > a"
+    },
+    {
+     "key": "t12",
      "type": "text",
      "label": "Link text",
      "default": "Web development",
@@ -162,9 +183,12 @@
      "t4": "/portfolio/details",
      "t5": "Noirform",
      "t6": "Brand art direction & visual identity",
-     "t7": "Branding",
-     "t8": "Web Design",
-     "t9": "Web development"
+     "t7": "#",
+     "t8": "Branding",
+     "t9": "#",
+     "t10": "Web Design",
+     "t11": "#",
+     "t12": "Web development"
     },
     {
      "t1": "/portfolio/details",
@@ -173,9 +197,12 @@
      "t4": "/portfolio/details",
      "t5": "Nebula",
      "t6": "UI/UX & product design for digital platforms",
-     "t7": "Branding",
-     "t8": "Web Design",
-     "t9": "Web development"
+     "t7": "#",
+     "t8": "Branding",
+     "t9": "#",
+     "t10": "Web Design",
+     "t11": "#",
+     "t12": "Web development"
     },
     {
      "t1": "/portfolio/details",
@@ -184,9 +211,12 @@
      "t4": "/portfolio/details",
      "t5": "Voidline",
      "t6": "3D animation & motion branding",
-     "t7": "Branding",
-     "t8": "Web Design",
-     "t9": "Web development"
+     "t7": "#",
+     "t8": "Branding",
+     "t9": "#",
+     "t10": "Web Design",
+     "t11": "#",
+     "t12": "Web development"
     }
    ]
   },
@@ -196,6 +226,13 @@
    "slots": [
     {
      "key": "t1",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "ul.d-flex > li > a"
+    },
+    {
+     "key": "t2",
      "type": "text",
      "label": "Link text",
      "default": "brand strategy",
@@ -204,16 +241,20 @@
    ],
    "items": [
     {
-     "t1": "brand strategy"
+     "t1": "#",
+     "t2": "brand strategy"
     },
     {
-     "t1": "visual identity"
+     "t1": "#",
+     "t2": "visual identity"
     },
     {
-     "t1": "startup branding"
+     "t1": "#",
+     "t2": "startup branding"
     },
     {
-     "t1": "design system"
+     "t1": "#",
+     "t2": "design system"
     }
    ]
   }

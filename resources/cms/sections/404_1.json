@@ -1,0 +1,92 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "404 error",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "404 error",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "Oops! That page can’t be found.",
+   "hint": "div.col-lg-7 > h1.reveal-text"
+  },
+  {
+   "key": "s4",
+   "type": "textarea",
+   "label": "Paragraph",
+   "default": "It looks like nothing was found at this location. Maybe try one of the links below or a search?",
+   "hint": "div.col-lg-7 > p.fw-400"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Placeholder",
+   "default": "Search...",
+   "hint": "form.w-75 > div.at-search-form-input > input"
+  },
+  {
+   "key": "s6",
+   "type": "text",
+   "label": "Text",
+   "default": "Search",
+   "hint": "span > span.text-1"
+  },
+  {
+   "key": "s7",
+   "type": "text",
+   "label": "Text",
+   "default": "Search",
+   "hint": "span > span.text-2"
+  },
+  {
+   "key": "s8",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/",
+   "hint": "div.row > div.col-lg-7 > a"
+  },
+  {
+   "key": "s9",
+   "type": "text",
+   "label": "Text",
+   "default": "Back to home",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s10",
+   "type": "text",
+   "label": "Text",
+   "default": "Back to home",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s11",
+   "type": "image",
+   "label": "Image",
+   "default": " assets/imgs/pages/img-168.webp",
+   "hint": "div.col-lg-5 > div.card_case__studies-avatar > img"
+  },
+  {
+   "key": "s12",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "Amelia Courtney",
+   "hint": "div.col-lg-5 > div.card_case__studies-avatar > img"
+  }
+ ],
+ "groups": [],
+ "type": "404_1",
+ "label": "Page not found: That page can’t be found",
+ "category": "404"
+}

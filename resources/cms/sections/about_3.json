@@ -1,0 +1,218 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "Who We Are",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "Who We Are",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "Our Journey",
+   "hint": "div.col-lg-7 > h3.text-white"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "A timeline of ideas, growth, and meaningful impact. From a",
+   "hint": "div.col-lg-7 > p.text-white"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "simple idea to shaping digital experiences that matter.",
+   "hint": "div.col-lg-7 > p.text-white"
+  },
+  {
+   "key": "s6",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/pricing",
+   "hint": "div.col-lg-3 > div.at-btn-group > a"
+  },
+  {
+   "key": "s7",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/pricing",
+   "hint": "div.col-lg-3 > div.at-btn-group > a"
+  },
+  {
+   "key": "s8",
+   "type": "text",
+   "label": "Link text",
+   "default": "Start a Project",
+   "hint": "div.at-btn-group > a.at-btn"
+  },
+  {
+   "key": "s9",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/pricing",
+   "hint": "div.col-lg-3 > div.at-btn-group > a"
+  },
+  {
+   "key": "s10",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-121.webp",
+   "hint": "div.alt-portfolio-item > a.alt-portfolio-thumb > img"
+  },
+  {
+   "key": "s11",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.alt-portfolio-item > a.alt-portfolio-thumb > img"
+  },
+  {
+   "key": "s12",
+   "type": "text",
+   "label": "Text",
+   "default": "Since 2012",
+   "hint": "div.content > span.bg-transparent"
+  },
+  {
+   "key": "s13",
+   "type": "text",
+   "label": "Heading",
+   "default": "Artificial intelligence and Big Data expert",
+   "hint": "div.content > h2.fw-400"
+  },
+  {
+   "key": "s14",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "We always provide people a complete solution upon focused of any business",
+   "hint": "div.content > p.text-white"
+  },
+  {
+   "key": "s15",
+   "type": "text",
+   "label": "Link text",
+   "default": "Orisa Nova",
+   "hint": "h3.h5 > a.common-underline"
+  },
+  {
+   "key": "s16",
+   "type": "text",
+   "label": "Text",
+   "default": "®",
+   "hint": "a.common-underline > sup"
+  },
+  {
+   "key": "s17",
+   "type": "text",
+   "label": "Text",
+   "default": "2021 — Expanding Capabilities",
+   "hint": "li.journey-list__item > span.journey-list__date"
+  },
+  {
+   "key": "s18",
+   "type": "text",
+   "label": "Heading",
+   "default": "From Design Studio to Digital Agency",
+   "hint": "div.journey-list__body > h3.h6"
+  },
+  {
+   "key": "s19",
+   "type": "textarea",
+   "label": "Paragraph",
+   "default": "As demand grew, so did our expertise. We expanded into UI/UX, web development, and digital strategy — building cross-functional teams to deliver end-to-end solutions.",
+   "hint": "div.journey-list__body > p.journey-list__desc"
+  },
+  {
+   "key": "s20",
+   "type": "text",
+   "label": "Text",
+   "default": "2022 — Trusted by Growing Brands",
+   "hint": "li.journey-list__item > span.journey-list__date"
+  },
+  {
+   "key": "s21",
+   "type": "text",
+   "label": "Heading",
+   "default": "ML Infrastructure Engineer",
+   "hint": "div.journey-list__body > h3.h6"
+  },
+  {
+   "key": "s22",
+   "type": "text",
+   "label": "Text",
+   "default": "Building Long-Term Partnerships",
+   "hint": "h3.h6 > span.journey-list__company"
+  },
+  {
+   "key": "s23",
+   "type": "textarea",
+   "label": "Paragraph",
+   "default": "We began working with scaling businesses and established brands, focusing on long-term collaboration instead of one-off projects. Our process matured, and our impact became measurable.",
+   "hint": "div.journey-list__body > p.journey-list__desc"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (li.journey-list__item)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Text",
+     "default": "2024 — Designing for the Future",
+     "hint": "li.journey-list__item > span.journey-list__date"
+    },
+    {
+     "key": "t2",
+     "type": "text",
+     "label": "Heading",
+     "default": "Innovation, Scale, and What’s Next",
+     "hint": "div.journey-list__body > h3.h6"
+    },
+    {
+     "key": "t3",
+     "type": "textarea",
+     "label": "Paragraph",
+     "default": "Today, we continue to evolve — embracing new technologies, smarter workflows, and future-ready design systems. Our journey is ongoing, and we’re just getting started.",
+     "hint": "div.journey-list__body > p.journey-list__desc"
+    },
+    {
+     "key": "t4",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "ul.journey-list > li.journey-list__item > a"
+    }
+   ],
+   "items": [
+    {
+     "t1": "2024 — Designing for the Future",
+     "t2": "Innovation, Scale, and What’s Next",
+     "t3": "Today, we continue to evolve — embracing new technologies, smarter workflows, and future-ready design systems. Our journey is ongoing, and we’re just getting started.",
+     "t4": "#"
+    },
+    {
+     "t1": "2025+ — Beyond Boundaries",
+     "t2": "The Next Chapter",
+     "t3": "With a global mindset and a passion for innovation, we’re shaping what’s next in digital experiences — together with ambitious partners around the world.",
+     "t4": "#"
+    }
+   ]
+  }
+ ],
+ "type": "about_3",
+ "label": "About: Who We Are Who We Are Our Journey A timeline of ",
+ "category": "about"
+}

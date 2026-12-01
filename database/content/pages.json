@@ -20,6 +20,14 @@
    [
     "global_footer",
     "Footer"
+   ],
+   [
+    "global_header_inner",
+    "Header (inner pages)"
+   ],
+   [
+    "global_footer_inner",
+    "Footer (inner pages)"
    ]
   ]
  },
@@ -87,7 +95,7 @@
  "portfolio": {
   "title": "Portfolio",
   "slug": "portfolio",
-  "template": "default",
+  "template": "inner",
   "is_system": true,
   "sections": [
    [
@@ -97,6 +105,178 @@
    [
     "portfolio_cta",
     "Call-to-action"
+   ]
+  ]
+ },
+ "about": {
+  "title": "About",
+  "slug": "about",
+  "template": "inner",
+  "is_system": true,
+  "sections": [
+   [
+    "about_1",
+    "About Us About Us We are a creative digital agen"
+   ],
+   [
+    "about_2",
+    "Revenue driven through digital strategy K"
+   ],
+   [
+    "about_3",
+    "Who We Are Who We Are Our Journey A timeline of "
+   ],
+   [
+    "about_4",
+    "View All Awards"
+   ],
+   [
+    "about_5",
+    "MEET OUR TEAM MEET OUR TEAM Behind the Visionari"
+   ],
+   [
+    "about_6",
+    "US cONTACT US Get in touch Start the conversatio"
+   ],
+   [
+    "about_7",
+    "Insights & Inspiration Insights & Inspiration Ex"
+   ],
+   [
+    "about_8",
+    "Section 8"
+   ]
+  ]
+ },
+ "services": {
+  "title": "Services",
+  "slug": "services",
+  "template": "inner",
+  "is_system": true,
+  "sections": [
+   [
+    "services_1",
+    "Orisa Studio"
+   ],
+   [
+    "services_2",
+    "OUR SOLUTIONS OUR SOLUTIONS Since"
+   ],
+   [
+    "services_3",
+    "Section 3"
+   ],
+   [
+    "services_4",
+    "Strategic pricing plans built to align digital e"
+   ],
+   [
+    "services_5",
+    "Still no luck"
+   ],
+   [
+    "services_6",
+    "US cONTACT US Get in touch Start the conversatio"
+   ]
+  ]
+ },
+ "team": {
+  "title": "Team",
+  "slug": "team",
+  "template": "inner",
+  "is_system": true,
+  "sections": [
+   [
+    "team_1",
+    "Orisa Studio"
+   ],
+   [
+    "team_2",
+    "MEET OUR TEAM MEET OUR TEAM Behind the Visionari"
+   ],
+   [
+    "team_3",
+    "Testimonials Testimonials Insights from Industry"
+   ]
+  ]
+ },
+ "pricing": {
+  "title": "Pricing",
+  "slug": "pricing",
+  "template": "inner",
+  "is_system": true,
+  "sections": [
+   [
+    "pricing_1",
+    "Section 1"
+   ],
+   [
+    "pricing_2",
+    "Strategic pricing plans built to align digital e"
+   ],
+   [
+    "pricing_3",
+    "OUR APPROACH OUR APPROACH How we approach strate"
+   ],
+   [
+    "pricing_4",
+    "FAQ FAQ Frequently Asked Questions Your question"
+   ]
+  ]
+ },
+ "faqs": {
+  "title": "FAQs",
+  "slug": "faqs",
+  "template": "inner",
+  "is_system": true,
+  "sections": [
+   [
+    "faqs_1",
+    "Frequently Asked Questions Frequently Asked Ques"
+   ],
+   [
+    "faqs_2",
+    "Browse by topic"
+   ],
+   [
+    "faqs_3",
+    "General Information Essential questions to under"
+   ],
+   [
+    "faqs_4",
+    "Still have a questions"
+   ]
+  ]
+ },
+ "contact": {
+  "title": "Contact",
+  "slug": "contact",
+  "template": "inner",
+  "is_system": true,
+  "sections": [
+   [
+    "contact_1",
+    "Section 1"
+   ],
+   [
+    "contact_2",
+    "US cONTACT US Get in touch Start the conversatio"
+   ]
+  ]
+ },
+ "404": {
+  "title": "Page not found",
+  "slug": "404",
+  "template": "inner",
+  "is_system": true,
+  "sections": [
+   [
+    "404_1",
+    "That page can’t be found"
+   ],
+   [
+    "404_2",
+    "Section 2"
    ]
   ]
  }

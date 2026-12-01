@@ -29,8 +29,9 @@
     @if ($preview)
         <div style="position:fixed;z-index:99999;left:0;right:0;top:0;background:#c8f169;color:#1d2410;text-align:center;font:600 13px/28px system-ui">PREVIEW - this page is not public ({{ $previewLabel ?? $page?->status }})</div>
     @endif
+    @php $v = ($variant ?? 'home') === 'inner' ? '_inner' : ''; @endphp
     {!! $globals['global_search'] ?? '' !!}
-    {!! $globals['global_header'] ?? '' !!}
+    {!! $globals['global_header' . $v] ?? '' !!}
     {!! $globals['global_offcanvas'] ?? '' !!}
     <div class="px-blur-bottom"></div>
     <!-- Begin magic cursor -->
@@ -39,12 +40,19 @@
     </div>
     <!-- End magic cursor -->
     <div id="smooth-wrapper">
-        <div id="smooth-content">
+        <div id="smooth-content"{!! $v === '_inner' ? ' class="z-index-3"' : '' !!}>
             <main class="{{ $mainClass ?? 'bg-neutral-0' }}">
                 {!! $body !!}
             </main>
+            @if ($v === '_inner')
+            <!-- Footer placeholder to maintain scroll height -->
+            <div class="footer-placeholder"></div>
+        </div>
+        {!! $globals['global_footer_inner'] ?? '' !!}
+            @else
             {!! $globals['global_footer'] ?? '' !!}
         </div>
+            @endif
     </div>
     <!-- back to top start -->
     <div class="back-to-top-wrapper">

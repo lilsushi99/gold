@@ -47,7 +47,7 @@
         </div>
         <div class="cs-portfolio-tag">
             <ul class="d-flex justify-content-md-end flex-wrap text-nowrap">
-                <li><a href="#">{{ $it['t7'] }}</a></li><li><a href="#">{{ $it['t8'] }}</a></li><li><a href="#">{{ $it['t9'] }}</a></li>
+                <li><a href="{{ cms_url($it['t7']) }}">{{ $it['t8'] }}</a></li><li><a href="{{ cms_url($it['t9']) }}">{{ $it['t10'] }}</a></li><li><a href="{{ cms_url($it['t11']) }}">{{ $it['t12'] }}</a></li>
             </ul>
         </div>
     </div>
@@ -67,7 +67,7 @@
         </div>
         <div class="cs-portfolio-tag">
             <ul class="d-flex justify-content-md-end flex-wrap text-nowrap">
-                @foreach (($g['g2'] ?? []) as $it)<li><a href="#">{{ $it['t1'] }}</a></li>@endforeach
+                @foreach (($g['g2'] ?? []) as $it)<li><a href="{{ cms_url($it['t1']) }}">{{ $it['t2'] }}</a></li>@endforeach
             </ul>
         </div>
     </div>

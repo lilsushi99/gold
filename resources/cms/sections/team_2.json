@@ -1,0 +1,263 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "MEET OUR TEAM",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "MEET OUR TEAM",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "Behind the Visionaries",
+   "hint": "div.col-lg-5 > h1.section-title"
+  },
+  {
+   "key": "s4",
+   "type": "textarea",
+   "label": "Paragraph",
+   "default": "Creative experts designing meaningful digital experiences that help ambitious brands grow faster and lead their markets.",
+   "hint": "div.col-lg-5 > p.fz-font-3xl"
+  },
+  {
+   "key": "s5",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team",
+   "hint": "div.col-lg-5 > div.at-btn-group > a"
+  },
+  {
+   "key": "s6",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team",
+   "hint": "div.col-lg-5 > div.at-btn-group > a"
+  },
+  {
+   "key": "s7",
+   "type": "text",
+   "label": "Link text",
+   "default": "Join our Team",
+   "hint": "div.at-btn-group > a.at-btn"
+  },
+  {
+   "key": "s8",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team",
+   "hint": "div.col-lg-5 > div.at-btn-group > a"
+  },
+  {
+   "key": "s9",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-17.webp",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s10",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "Darrell Steward",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s11",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team/details",
+   "hint": "div.col-lg-3 > div.team-card > a"
+  },
+  {
+   "key": "s12",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team/details",
+   "hint": "div.team-card > div.team-card-content > a"
+  },
+  {
+   "key": "s13",
+   "type": "text",
+   "label": "Heading",
+   "default": "Darrell Steward",
+   "hint": "a.team-card-name > h2.h6"
+  },
+  {
+   "key": "s14",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "UI/UX Designer",
+   "hint": "div.team-card-content > p.team-card-position"
+  },
+  {
+   "key": "s15",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-18.webp",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s16",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "Amelia Courtney",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s17",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team/details",
+   "hint": "div.col-lg-3 > div.team-card > a"
+  },
+  {
+   "key": "s18",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team/details",
+   "hint": "div.team-card > div.team-card-content > a"
+  },
+  {
+   "key": "s19",
+   "type": "text",
+   "label": "Heading",
+   "default": "Amelia Courtney",
+   "hint": "a.team-card-name > h2.h6"
+  },
+  {
+   "key": "s20",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Project Manager",
+   "hint": "div.team-card-content > p.team-card-position"
+  },
+  {
+   "key": "s21",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-19.webp",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s22",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "Esther Howard",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s23",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team/details",
+   "hint": "div.col-lg-3 > div.team-card > a"
+  },
+  {
+   "key": "s24",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team/details",
+   "hint": "div.team-card > div.team-card-content > a"
+  },
+  {
+   "key": "s25",
+   "type": "text",
+   "label": "Heading",
+   "default": "Esther Howard",
+   "hint": "a.team-card-name > h2.h6"
+  },
+  {
+   "key": "s26",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Software Developer",
+   "hint": "div.team-card-content > p.team-card-position"
+  },
+  {
+   "key": "s27",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-20.webp",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s28",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "Jacob Jones",
+   "hint": "div.team-card-image > div.anim-zoomin > img"
+  },
+  {
+   "key": "s29",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team/details",
+   "hint": "div.col-lg-3 > div.team-card > a"
+  },
+  {
+   "key": "s30",
+   "type": "url",
+   "label": "Link URL",
+   "default": "/team/details",
+   "hint": "div.team-card > div.team-card-content > a"
+  },
+  {
+   "key": "s31",
+   "type": "text",
+   "label": "Heading",
+   "default": "Jacob Jones",
+   "hint": "a.team-card-name > h2.h6"
+  },
+  {
+   "key": "s32",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Marketing CEO",
+   "hint": "div.team-card-content > p.team-card-position"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (p.neutral-900)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Paragraph",
+     "default": "[ Conversion-focused ]",
+     "hint": "div.d-flex > p.neutral-900"
+    }
+   ],
+   "items": [
+    {
+     "t1": "[ Conversion-focused ]"
+    },
+    {
+     "t1": "[ Data-driven ]"
+    },
+    {
+     "t1": "[ Built for scale ]"
+    },
+    {
+     "t1": "[ User-centric ]"
+    },
+    {
+     "t1": "[Future-proof]"
+    }
+   ]
+  }
+ ],
+ "type": "team_2",
+ "label": "Team: MEET OUR TEAM MEET OUR TEAM Behind the Visionari",
+ "category": "team"
+}

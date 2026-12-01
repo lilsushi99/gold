@@ -64,6 +64,13 @@
    "slots": [
     {
      "key": "t1",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "ul.at-categories-list > li > a"
+    },
+    {
+     "key": "t2",
      "type": "text",
      "label": "Link text",
      "default": "UI / UX Design",
@@ -72,40 +79,52 @@
    ],
    "items": [
     {
-     "t1": "UI / UX Design"
+     "t1": "#",
+     "t2": "UI / UX Design"
     },
     {
-     "t1": "Photography"
+     "t1": "#",
+     "t2": "Photography"
     },
     {
-     "t1": "Digital Marketing"
+     "t1": "#",
+     "t2": "Digital Marketing"
     },
     {
-     "t1": "Creative"
+     "t1": "#",
+     "t2": "Creative"
     },
     {
-     "t1": "Innovative"
+     "t1": "#",
+     "t2": "Innovative"
     },
     {
-     "t1": "Visionary"
+     "t1": "#",
+     "t2": "Visionary"
     },
     {
-     "t1": "Disruptive"
+     "t1": "#",
+     "t2": "Disruptive"
     },
     {
-     "t1": "Adaptive"
+     "t1": "#",
+     "t2": "Adaptive"
     },
     {
-     "t1": "Reliable"
+     "t1": "#",
+     "t2": "Reliable"
     },
     {
-     "t1": "Scalable"
+     "t1": "#",
+     "t2": "Scalable"
     },
     {
-     "t1": "Impactful"
+     "t1": "#",
+     "t2": "Impactful"
     },
     {
-     "t1": "Dynamic"
+     "t1": "#",
+     "t2": "Dynamic"
     }
    ]
   }

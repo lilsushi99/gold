@@ -89,6 +89,10 @@ if __name__ == '__main__':
     pages = build_home()
     import build_portfolio
     pages.update(build_portfolio.build(write_section, URL_MAP))
+    import build_inner
+    pages.update(build_inner.build(write_section, URL_MAP))
+    pages['portfolio']['template'] = 'inner'
+    pages['_global']['sections'] += [('global_header_inner', 'Header (inner pages)'), ('global_footer_inner', 'Footer (inner pages)')]
     CONTENT.mkdir(parents=True, exist_ok=True)
     (CONTENT / 'pages.json').write_text(json.dumps(pages, indent=1, ensure_ascii=False), encoding='utf-8')
     print('pages.json written')

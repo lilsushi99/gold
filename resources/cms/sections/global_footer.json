@@ -99,6 +99,13 @@
    "slots": [
     {
      "key": "t1",
+     "type": "url",
+     "label": "Link URL",
+     "default": "#",
+     "hint": "div.at-footer-widget > div.at-hero-social > a"
+    },
+    {
+     "key": "t2",
      "type": "text",
      "label": "Link text",
      "default": "Twitter",
@@ -107,22 +114,28 @@
    ],
    "items": [
     {
-     "t1": "Twitter"
+     "t1": "#",
+     "t2": "Twitter"
     },
     {
-     "t1": "Facebook"
+     "t1": "#",
+     "t2": "Facebook"
     },
     {
-     "t1": "Instagram"
+     "t1": "#",
+     "t2": "Instagram"
     },
     {
-     "t1": "Linkedin"
+     "t1": "#",
+     "t2": "Linkedin"
     },
     {
-     "t1": "Behance"
+     "t1": "#",
+     "t2": "Behance"
     },
     {
-     "t1": "Dribbble"
+     "t1": "#",
+     "t2": "Dribbble"
     }
    ]
   },

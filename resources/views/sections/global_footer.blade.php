@@ -21,8 +21,8 @@
                                     <h5 class="h4 text-white text-decoration-underline text-wrap">{{ $s['s8'] }}</h5>
                                     <div class="at-footer-widget at-footer-link pt-50">
                                         <div class="at-hero-social justify-content-lg-end">
-                                            @foreach (($g['g1'] ?? []) as $it)<a href="#">
-                                                {{ $it['t1'] }}
+                                            @foreach (($g['g1'] ?? []) as $it)<a href="{{ cms_url($it['t1']) }}">
+                                                {{ $it['t2'] }}
                                                 <svg xmlns="http://www.w3.org/2000/svg" width="9" height="10" viewBox="0 0 9 10" fill="none">
                                                     <path d="M5.62494 9.99994L0.562517 10L0.5625 8.75003L4.49994 8.74996L4.5 2.39273L2.27828 4.86124L1.48278 3.97739L5.0625 0L8.64225 3.97739L7.84676 4.86124L5.625 2.3927L5.62494 9.99994Z" fill="currentColor" />
                                                 </svg>

@@ -1,0 +1,92 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Heading",
+   "default": "$",
+   "hint": "div.col-lg-4 > h2.h1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Value",
+   "default": "28",
+   "hint": "div.col-lg-4 > h2.h1 > span"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "M+",
+   "hint": "div.col-lg-4 > h2.h1"
+  },
+  {
+   "key": "s4",
+   "type": "text",
+   "label": "Heading",
+   "default": "Revenue driven through",
+   "hint": "div.col-lg-4 > h3.h6"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Heading",
+   "default": "digital strategy",
+   "hint": "div.col-lg-4 > h3.h6"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (div.col-lg-4)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "text",
+     "label": "Value",
+     "default": "64",
+     "hint": "div.col-lg-4 > h2.h1 > span"
+    },
+    {
+     "key": "t2",
+     "type": "text",
+     "label": "Heading",
+     "default": "K+",
+     "hint": "div.col-lg-4 > h2.h1"
+    },
+    {
+     "key": "t3",
+     "type": "text",
+     "label": "Heading",
+     "default": "Qualified leads",
+     "hint": "div.col-lg-4 > h3.h6"
+    },
+    {
+     "key": "t4",
+     "type": "text",
+     "label": "Heading",
+     "default": "generated",
+     "hint": "div.col-lg-4 > h3.h6"
+    }
+   ],
+   "items": [
+    {
+     "t1": "64",
+     "t2": "K+",
+     "t3": "Qualified leads",
+     "t4": "generated"
+    },
+    {
+     "t1": "190",
+     "t2": "+",
+     "t3": "Brands scaled",
+     "t4": "with Orisa"
+    }
+   ]
+  }
+ ],
+ "type": "about_2",
+ "label": "About: Revenue driven through digital strategy K",
+ "category": "about"
+}

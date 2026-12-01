@@ -47,9 +47,14 @@ Seeder reads `ADMIN_EMAIL` / `ADMIN_PASSWORD` from `.env`; the SQL export contai
       Grid + filter buttons are `<x-cms-portfolio-grid/>` / `<x-cms-portfolio-filters/>` components (original markup, DB data). Demo projects are imported by ContentSeeder as records (template images registered as Media with path `assets/...`, never deleted from disk).
 - Draft/publish: editors change only `pages.draft` (JSON); `PageDraft::publish()` updates live rows in place (stable section ids `s<id>`), keeps 25 revisions; admin preview (`?preview=1`) renders the draft; visitors keep seeing live content.
 
+- [x] **Deployment**: `CPANEL_DEPLOYMENT.md` (two layouts, no SSH needed), `tools/build-release.sh` (zip, 35 MB), `tools/verify-deploy.sh` + `tests/manual/deploy_check.py`
+      (simulates cPanel layouts A and B from the zip with a fresh SQL import in production mode: 19/19 checks each). Uploads live in `public/uploads` (no storage:link).
+      Lessons fixed: zip drops empty dirs (placeholder files), config:cache bakes public path (auto-detect sibling `public_html`).
+- [x] Inner pages converted (about, services, team, pricing, faqs, contact, 404) with `inner` header/footer variants; parity 99.8-100% vs originals (remaining diff = a demo email in the shared side panel). Custom branded 404.
+
 ## Known gaps / honest notes
-- **Inner pages use a different header variant than the homepage** (original portfolio-1 header: `menu-light style-1`, `favicon.svg`, no `changeless`). Currently every page shows the homepage header. Fix when converting inner pages: add a second global header block (`global_header_inner`) chosen per page template.
-- `/portfolio` list parity vs original `portfolio-1.html` was only checked for the header (differs as above); body/grid parity still to be measured with `tests/manual/parity.py` after the header fix.
+- `/portfolio` and `/portfolio/{slug}` parity vs original `portfolio-1.html` / `portfolio-details-1.html` not yet measured with `tests/manual/parity.py`.
+- Contact forms still `action="#"`; blog, sitemap/robots/redirects, activity-log viewer not built.
 - Real-browser visual testing (desktop/tablet/mobile) has NOT been done (no browser in the sandbox). Must be done by a human or on a machine with a browser before launch.
 - Rich text editing is a plain textarea (blank line = paragraph, basic HTML allowed and sanitised by `App\Support\Html`). A WYSIWYG editor can be vendored later.
 - Footer/social/offcanvas link lists remain plain editable groups (not bound to settings).

@@ -26,7 +26,7 @@ class ProjectController extends Controller
         $globals = ($globalPage?->sections ?? collect())->keyBy('type')->map(fn ($s) => SectionRenderer::render($s));
 
         return response()->view('layouts.app', [
-            'page' => null,
+            'variant' => 'inner', 'page' => null,
             'seo' => SeoService::forProject($project),
             'body' => view('portfolio.show', compact('project', 'gallery', 'related'))->render(),
             'globals' => $globals, 'preview' => $preview && $project->status !== 'published',

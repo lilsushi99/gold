@@ -66,7 +66,8 @@ def skeleton(n):
         return 'svg'
     cls = re.search(r'class=["\']([^"\']*)', n.open)
     cls = ' '.join(sorted(cls.group(1).split())) if cls else ''
-    return f"{n.name}.{cls}[{names}](" + ','.join(skeleton(k) for k in n.kids if k.kind == 'el') + ')'
+    kids = ','.join(skeleton(k) if k.kind == 'el' else 'T' for k in n.kids if k.kind == 'el' or (k.kind == 'text' and k.raw.strip()))
+    return f"{n.name}.{cls}[{names}](" + kids + ')'
 
 
 def has_slot(n):
@@ -94,10 +95,11 @@ class Ctx:
         return key
 
 
-def slot_kind(name, lname, raw):
-    """Which kind of slot (if any) an attribute becomes."""
+def slot_kind(name, lname, raw, loose=False):
+    """Which kind of slot (if any) an attribute becomes. loose=True (inside repeating groups) also slots '#'/empty links
+    so every item of a group has the same set of fields."""
     if (name, lname) in URL_ATTRS or lname in ANY_URL_ATTRS:
-        return None if (raw in ('', '#') or raw.startswith('javascript:')) else 'url'
+        return None if ((raw in ('', '#') and not loose) or raw.startswith('javascript:')) else 'url'
     if (name, lname) in TEXT_ATTRS or lname in ANY_TEXT_ATTRS:
         return 'text'
     if lname == 'style' and 'url(' in raw and re.search(r'url\((["\']?)([^)"\']+)\1\)', raw):
@@ -111,7 +113,7 @@ def raw_of(n):
     return n.open + ''.join(raw_of(k) for k in n.kids) + n.close
 
 
-def collect_static(node, out=None, counter=None):
+def collect_static(node, out=None, counter=None, loose=True):
     """{(element index, attribute): value} for attributes that are NOT slots, plus svg markup, in emit() order."""
     out = {} if out is None else out
     counter = counter if counter is not None else [0]
@@ -121,14 +123,14 @@ def collect_static(node, out=None, counter=None):
     i = counter[0]
     for m in ATTR.finditer(node.open):
         name, val = m.group(2), H.unescape(m.group(4))
-        if node.name != 'svg' and slot_kind(node.name, name.lower(), val):
+        if node.name != 'svg' and slot_kind(node.name, name.lower(), val, loose):
             continue
         out[(i, name.lower())] = val
     if node.name == 'svg':
         out[(i, '__svg__')] = raw_of(node)
         return out
     for k in node.kids:
-        collect_static(k, out, counter)
+        collect_static(k, out, counter, loose)
     return out
 
 
@@ -160,7 +162,7 @@ def attr_pass(n, ctx, anc):
         pre, name, q, val = m.groups()
         lname = name.lower()
         raw = H.unescape(val)
-        kind = slot_kind(n.name, lname, raw)
+        kind = slot_kind(n.name, lname, raw, ctx.var == '$it')
         if kind == 'url':
             raw = map_url(raw, ctx.url_map)
             typ = 'image' if (n.name in ('img', 'source') or lname in ANY_URL_ATTRS or lname == 'poster') else 'url'

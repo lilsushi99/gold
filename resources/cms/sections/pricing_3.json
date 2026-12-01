@@ -1,0 +1,176 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "text",
+   "label": "Text",
+   "default": "OUR APPROACH",
+   "hint": "span.text-uppercase > span.text-1"
+  },
+  {
+   "key": "s2",
+   "type": "text",
+   "label": "Text",
+   "default": "OUR APPROACH",
+   "hint": "span.text-uppercase > span.text-2"
+  },
+  {
+   "key": "s3",
+   "type": "text",
+   "label": "Heading",
+   "default": "How we approach strategy",
+   "hint": "div.col-lg-6 > h3.reveal-text"
+  },
+  {
+   "key": "s4",
+   "type": "textarea",
+   "label": "Heading",
+   "default": "We combine research, analysis, and strategic thinking into a clear, decision-making framework.",
+   "hint": "div.col-lg-6 > h3.h6"
+  },
+  {
+   "key": "s5",
+   "type": "text",
+   "label": "Heading",
+   "default": "[01]",
+   "hint": "div.at-service-card-number > h3.h6"
+  },
+  {
+   "key": "s6",
+   "type": "text",
+   "label": "Link text",
+   "default": "Explore",
+   "hint": "h4.mt-3 > a"
+  },
+  {
+   "key": "s7",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Understand context constraints, goals and assumptions",
+   "hint": "div.at-service-card-description > p.mb-0"
+  },
+  {
+   "key": "s8",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-161.webp",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s9",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s10",
+   "type": "text",
+   "label": "Heading",
+   "default": "[02]",
+   "hint": "div.at-service-card-number > h3.h6"
+  },
+  {
+   "key": "s11",
+   "type": "text",
+   "label": "Link text",
+   "default": "Synthesize",
+   "hint": "h4.mt-3 > a"
+  },
+  {
+   "key": "s12",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Turn data into meaningful insights",
+   "hint": "div.at-service-card-description > p.mb-0"
+  },
+  {
+   "key": "s13",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-162.webp",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s14",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s15",
+   "type": "text",
+   "label": "Heading",
+   "default": "[03]",
+   "hint": "div.at-service-card-number > h3.h6"
+  },
+  {
+   "key": "s16",
+   "type": "text",
+   "label": "Link text",
+   "default": "Frame",
+   "hint": "h4.mt-3 > a"
+  },
+  {
+   "key": "s17",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Define problems & opportunities and priorities",
+   "hint": "div.at-service-card-description > p.mb-0"
+  },
+  {
+   "key": "s18",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-163.webp",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s19",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s20",
+   "type": "text",
+   "label": "Heading",
+   "default": "[04]",
+   "hint": "div.at-service-card-number > h3.h6"
+  },
+  {
+   "key": "s21",
+   "type": "text",
+   "label": "Link text",
+   "default": "Guide",
+   "hint": "h4.mt-3 > a"
+  },
+  {
+   "key": "s22",
+   "type": "text",
+   "label": "Paragraph",
+   "default": "Translate insight into action",
+   "hint": "div.at-service-card-description > p.mb-0"
+  },
+  {
+   "key": "s23",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-164.webp",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  },
+  {
+   "key": "s24",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.at-service-card-content > div.at-service-card-img > img"
+  }
+ ],
+ "groups": [],
+ "type": "pricing_3",
+ "label": "Pricing: OUR APPROACH OUR APPROACH How we approach strate",
+ "category": "pricing"
+}

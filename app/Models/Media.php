@@ -30,7 +30,7 @@ class Media extends Model
     public function getUrlAttribute(): string
     {
         // Root-relative so it works on any domain (dev, staging, production, imported SQL).
-        return str_starts_with($this->path, 'assets/') ? '/' . $this->path : '/storage/' . ltrim($this->path, '/');
+        return str_starts_with($this->path, 'assets/') ? '/' . $this->path : '/uploads/' . ltrim($this->path, '/');
     }
 
     public function isImage(): bool

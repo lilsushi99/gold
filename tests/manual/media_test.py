@@ -15,7 +15,7 @@ check('admin opens media library', c.get('/admin/media')[0] == 200)
 
 code, _, body = c.upload('/admin/media', [('Team Photo.PNG', img(400, 300), 'image/png')], tok)
 j = json.loads(body); m = j['uploaded'][0] if j.get('uploaded') else {}
-check('valid PNG uploads', code == 200 and m.get('width') == 400 and m['url'].startswith('/storage/media/'))
+check('valid PNG uploads', code == 200 and m.get('width') == 400 and m['url'].startswith('/uploads/media/'))
 check('uploaded file is publicly reachable (200, image/png)', c.get(m['url'])[0] == 200)
 check('filename is slugged + randomised', 'team-photo-' in m['url'] and m['url'].endswith('.png'))
 
@@ -65,7 +65,7 @@ check('usage is shown on the edit page', 'test_logo' in c.get(f'/admin/media/{mi
 sql("DELETE FROM settings WHERE `key`='test_logo'")
 path = sql(f"SELECT path FROM media WHERE id={mid}")
 c.post(f'/admin/media/{mid}', {'_token': tk, '_method': 'DELETE'})
-check('unused file deletes (row + file)', sql(f"SELECT COUNT(*) FROM media WHERE id={mid}") == '0' and not os.path.exists('storage/app/public/' + path))
+check('unused file deletes (row + file)', sql(f"SELECT COUNT(*) FROM media WHERE id={mid}") == '0' and not os.path.exists('public/uploads/' + path))
 
 # permissions
 for role, can in [('seo-admin', False), ('content-admin', True)]:

@@ -1,0 +1,214 @@
+{
+ "slots": [],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (li.at-brand-item)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "hidden",
+     "label": "Hidden attribute: data-logo",
+     "default": "01",
+     "hint": "li.at-brand-item > div.brand > span",
+     "attr": "data-logo"
+    },
+    {
+     "key": "t2",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/template/logo/logo-brand-01.webp",
+     "hint": "div.brand > span.brand-logo-slide > img"
+    },
+    {
+     "key": "t3",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.brand > span.brand-logo-slide > img"
+    },
+    {
+     "key": "t4",
+     "type": "hidden",
+     "label": "Hidden attribute: data-logo",
+     "default": "02",
+     "hint": "li.at-brand-item > div.brand > span",
+     "attr": "data-logo"
+    },
+    {
+     "key": "t5",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/template/logo/logo-brand-02.webp",
+     "hint": "div.brand > span.brand-logo-slide > img"
+    },
+    {
+     "key": "t6",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.brand > span.brand-logo-slide > img"
+    },
+    {
+     "key": "t7",
+     "type": "hidden",
+     "label": "Hidden attribute: data-logo",
+     "default": "03",
+     "hint": "li.at-brand-item > div.brand > span",
+     "attr": "data-logo"
+    },
+    {
+     "key": "t8",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/template/logo/logo-brand-03.webp",
+     "hint": "div.brand > span.brand-logo-slide > img"
+    },
+    {
+     "key": "t9",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "orisa",
+     "hint": "div.brand > span.brand-logo-slide > img"
+    }
+   ],
+   "items": [
+    {
+     "t1": "01",
+     "t2": "assets/imgs/template/logo/logo-brand-01.webp",
+     "t3": "orisa",
+     "t4": "02",
+     "t5": "assets/imgs/template/logo/logo-brand-02.webp",
+     "t6": "orisa",
+     "t7": "03",
+     "t8": "assets/imgs/template/logo/logo-brand-03.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "05",
+     "t2": "assets/imgs/template/logo/logo-brand-05.webp",
+     "t3": "orisa",
+     "t4": "06",
+     "t5": "assets/imgs/template/logo/logo-brand-06.webp",
+     "t6": "orisa",
+     "t7": "07",
+     "t8": "assets/imgs/template/logo/logo-brand-07.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "03",
+     "t2": "assets/imgs/template/logo/logo-brand-03.webp",
+     "t3": "orisa",
+     "t4": "04",
+     "t5": "assets/imgs/template/logo/logo-brand-04.webp",
+     "t6": "orisa",
+     "t7": "05",
+     "t8": "assets/imgs/template/logo/logo-brand-05.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "04",
+     "t2": "assets/imgs/template/logo/logo-brand-04.webp",
+     "t3": "orisa",
+     "t4": "05",
+     "t5": "assets/imgs/template/logo/logo-brand-05.webp",
+     "t6": "orisa",
+     "t7": "06",
+     "t8": "assets/imgs/template/logo/logo-brand-06.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "06",
+     "t2": "assets/imgs/template/logo/logo-brand-06.webp",
+     "t3": "orisa",
+     "t4": "07",
+     "t5": "assets/imgs/template/logo/logo-brand-07.webp",
+     "t6": "orisa",
+     "t7": "08",
+     "t8": "assets/imgs/template/logo/logo-brand-08.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "07",
+     "t2": "assets/imgs/template/logo/logo-brand-07.webp",
+     "t3": "orisa",
+     "t4": "08",
+     "t5": "assets/imgs/template/logo/logo-brand-08.webp",
+     "t6": "orisa",
+     "t7": "09",
+     "t8": "assets/imgs/template/logo/logo-brand-09.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "08",
+     "t2": "assets/imgs/template/logo/logo-brand-08.webp",
+     "t3": "orisa",
+     "t4": "09",
+     "t5": "assets/imgs/template/logo/logo-brand-09.webp",
+     "t6": "orisa",
+     "t7": "10",
+     "t8": "assets/imgs/template/logo/logo-brand-10.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "02",
+     "t2": "assets/imgs/template/logo/logo-brand-02.webp",
+     "t3": "orisa",
+     "t4": "03",
+     "t5": "assets/imgs/template/logo/logo-brand-03.webp",
+     "t6": "orisa",
+     "t7": "04",
+     "t8": "assets/imgs/template/logo/logo-brand-04.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "07",
+     "t2": "assets/imgs/template/logo/logo-brand-07.webp",
+     "t3": "orisa",
+     "t4": "09",
+     "t5": "assets/imgs/template/logo/logo-brand-09.webp",
+     "t6": "orisa",
+     "t7": "08",
+     "t8": "assets/imgs/template/logo/logo-brand-08.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "09",
+     "t2": "assets/imgs/template/logo/logo-brand-09.webp",
+     "t3": "orisa",
+     "t4": "08",
+     "t5": "assets/imgs/template/logo/logo-brand-08.webp",
+     "t6": "orisa",
+     "t7": "10",
+     "t8": "assets/imgs/template/logo/logo-brand-10.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "06",
+     "t2": "assets/imgs/template/logo/logo-brand-06.webp",
+     "t3": "orisa",
+     "t4": "08",
+     "t5": "assets/imgs/template/logo/logo-brand-08.webp",
+     "t6": "orisa",
+     "t7": "07",
+     "t8": "assets/imgs/template/logo/logo-brand-07.webp",
+     "t9": "orisa"
+    },
+    {
+     "t1": "08",
+     "t2": "assets/imgs/template/logo/logo-brand-08.webp",
+     "t3": "orisa",
+     "t4": "09",
+     "t5": "assets/imgs/template/logo/logo-brand-09.webp",
+     "t6": "orisa",
+     "t7": "07",
+     "t8": "assets/imgs/template/logo/logo-brand-07.webp",
+     "t9": "orisa"
+    }
+   ]
+  }
+ ],
+ "type": "about_8",
+ "label": "About: Section 8",
+ "category": "about"
+}

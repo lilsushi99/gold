@@ -1,0 +1,161 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/template/logo/logo-brand-01.webp",
+   "hint": "p > span.client-box > img"
+  },
+  {
+   "key": "s2",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "image",
+   "hint": "p > span.client-box > img"
+  },
+  {
+   "key": "s3",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/template/logo/logo-brand-05.webp",
+   "hint": "p > span.client-box > img"
+  },
+  {
+   "key": "s4",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "image",
+   "hint": "p > span.client-box > img"
+  },
+  {
+   "key": "s5",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/template/logo/logo-brand-02.webp",
+   "hint": "p > span.client-box > img"
+  },
+  {
+   "key": "s6",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "image",
+   "hint": "p > span.client-box > img"
+  }
+ ],
+ "groups": [
+  {
+   "key": "g1",
+   "label": "Repeating items (p)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/template/logo/logo-brand-02.webp",
+     "hint": "p > span.client-box > img"
+    },
+    {
+     "key": "t2",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "image",
+     "hint": "p > span.client-box > img"
+    }
+   ],
+   "items": [
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-02.webp",
+     "t2": "image"
+    },
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-03.webp",
+     "t2": "image"
+    },
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-04.webp",
+     "t2": "image"
+    }
+   ]
+  },
+  {
+   "key": "g2",
+   "label": "Repeating items (p)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/template/logo/logo-brand-06.webp",
+     "hint": "p > span.client-box > img"
+    },
+    {
+     "key": "t2",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "image",
+     "hint": "p > span.client-box > img"
+    }
+   ],
+   "items": [
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-06.webp",
+     "t2": "image"
+    },
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-07.webp",
+     "t2": "image"
+    },
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-08.webp",
+     "t2": "image"
+    },
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-09.webp",
+     "t2": "image"
+    },
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-10.webp",
+     "t2": "image"
+    }
+   ]
+  },
+  {
+   "key": "g3",
+   "label": "Repeating items (p)",
+   "slots": [
+    {
+     "key": "t1",
+     "type": "image",
+     "label": "Image",
+     "default": "assets/imgs/template/logo/logo-brand-05.webp",
+     "hint": "p > span.client-box > img"
+    },
+    {
+     "key": "t2",
+     "type": "alt",
+     "label": "Image alt text",
+     "default": "image",
+     "hint": "p > span.client-box > img"
+    }
+   ],
+   "items": [
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-05.webp",
+     "t2": "image"
+    },
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-07.webp",
+     "t2": "image"
+    },
+    {
+     "t1": "assets/imgs/template/logo/logo-brand-03.webp",
+     "t2": "image"
+    }
+   ]
+  }
+ ],
+ "type": "404_2",
+ "label": "Page not found: Section 2",
+ "category": "404"
+}

@@ -27,6 +27,9 @@ No Packagist access? See `tools/offline-composer/README.md`.
 Create an empty utf8mb4 database, then import `database/sql/complete_database.sql`.
 It creates the same structure and initial data as `migrate --seed` (administrator: see below).
 
+## Deploying
+See **CPANEL_DEPLOYMENT.md** (cPanel guide, two layouts, no SSH required). Build a release zip with `composer install --no-dev && tools/build-release.sh`; verify it with `tools/verify-deploy.sh`.
+
 ## Initial administrator
 Seeded once from `.env` (`ADMIN_NAME`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`). If `ADMIN_PASSWORD` is empty a random
 password is generated and printed. The account **must change its password at first login**.

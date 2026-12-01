@@ -1,0 +1,22 @@
+{
+ "slots": [
+  {
+   "key": "s1",
+   "type": "image",
+   "label": "Image",
+   "default": "assets/imgs/pages/img-166.webp",
+   "hint": "div.pt-85 > div.at-banner-thumb > img"
+  },
+  {
+   "key": "s2",
+   "type": "alt",
+   "label": "Image alt text",
+   "default": "orisa",
+   "hint": "div.pt-85 > div.at-banner-thumb > img"
+  }
+ ],
+ "groups": [],
+ "type": "contact_1",
+ "label": "Contact: Section 1",
+ "category": "contact"
+}

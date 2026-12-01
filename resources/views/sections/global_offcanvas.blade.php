@@ -47,9 +47,9 @@
                 <h3 class="at-offcanvas-title sm">{{ $s['s10'] }}</h3>
                 <ul class="at-offcanvas-social__grid">
                     @foreach (($g['g3'] ?? []) as $it)<li>
-                        <a href="#" class="at-offcanvas-social__link" aria-label="{{ $it['t1'] }}">
-                            {!! $it['t2'] !!}
-                            <span>{{ $it['t3'] }}</span>
+                        <a href="{{ cms_url($it['t1']) }}" class="at-offcanvas-social__link" aria-label="{{ $it['t2'] }}">
+                            {!! $it['t3'] !!}
+                            <span>{{ $it['t4'] }}</span>
                         </a>
                     </li>@endforeach
                 </ul>
@@ -82,9 +82,9 @@
                 <div class="at-offcanvas-social">
                     <ul class="at-offcanvas-social__grid">
                         @foreach (($g['g4'] ?? []) as $it)<li>
-                            <a href="#" class="at-offcanvas-social__link" aria-label="{{ $it['t1'] }}">
-                                {!! $it['t2'] !!}
-                                <span>{{ $it['t3'] }}</span>
+                            <a href="{{ cms_url($it['t1']) }}" class="at-offcanvas-social__link" aria-label="{{ $it['t2'] }}">
+                                {!! $it['t3'] !!}
+                                <span>{{ $it['t4'] }}</span>
                             </a>
                         </li>@endforeach
                     </ul>

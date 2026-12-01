@@ -46,7 +46,7 @@
                     <div class="at-categories">
                         <h3 class="at-categories-title">{{ $s['s8'] }}</h3>
                         <ul class="at-categories-list">
-                            @foreach (($g['g1'] ?? []) as $it)<li><a href="#" class="at-categories-item">{{ $it['t1'] }}</a></li>@endforeach
+                            @foreach (($g['g1'] ?? []) as $it)<li><a href="{{ cms_url($it['t1']) }}" class="at-categories-item">{{ $it['t2'] }}</a></li>@endforeach
                         </ul>
                     </div>
                 </div>
